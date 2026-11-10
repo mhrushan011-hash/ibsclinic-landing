@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   // "ibs clinic mumbai", so the title should say exactly that.
   title: "IBS Clinic Mumbai — Specialist IBS Treatment, Online Across India",
   description:
-    "IBS Clinic: specialist IBS care in Virar (W), Mumbai and online across India. Ayurveda, diet and modern testing for IBS-C, IBS-D and IBS-M. Book a free evaluation.",
+    "IBS specialist doctors in Virar (W), Mumbai and online across India. Ayurveda with modern gut science for IBS-C, IBS-D and IBS-M. Book a free evaluation.",
   alternates: { canonical: "/" },
 };
 

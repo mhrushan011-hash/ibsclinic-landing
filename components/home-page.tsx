@@ -17,6 +17,18 @@ import { GutTopicsGrid } from "@/components/gut-topics-grid";
 import { pushEvent } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
 import type { Step } from "@/lib/gut-pages/types";
+import {
+  GutFactorsSection,
+  MetabolicSection,
+  ProfessionalsStrip,
+} from "@/components/home-extra-sections";
+import {
+  FOUNDER_NOTE,
+  HERO_FOUNDED_LINE,
+  HOME_DISCLAIMER,
+  SYMPTOMS_LEAD,
+} from "@/lib/home-content";
+import { ASSESSMENT_FORM_URL } from "@/lib/nav";
 
 const NORMAL_STOOL_STEPS: ReadonlyArray<Step> = [
   { title: "Soft stool reaches the exit", body: "Nothing about the stool itself looks wrong." },
@@ -111,23 +123,23 @@ const SELF_CHECK: ReadonlyArray<string> = [
 const STEPS: ReadonlyArray<{ n: number; h: string; p: string }> = [
   {
     n: 1,
-    h: "Personalised diagnosis",
-    p: "A senior doctor takes a one-on-one history — symptoms, triggers, prior treatments, lifestyle, dosha. We order tests only if they'll change the plan.",
+    h: "Tell us your complete health story",
+    p: "You submit a detailed health questionnaire covering your symptoms, bowel habits, food patterns, medical history, lifestyle and previous treatments, along with any reports. Our clinical team reviews your case to understand your digestive pattern.",
   },
   {
     n: 2,
-    h: "Plan tailored to your IBS type",
-    p: "IBS-D, IBS-C, IBS-M — each gets a different plan. Ayurvedic medicine, a personalised diet, targeted lifestyle changes.",
+    h: "Your doctor and personalised recommendations",
+    p: "A suitable doctor from our team is assigned according to your symptoms and clinical needs. The doctor discusses your case, explains the clinical findings, possible contributing factors and any further investigations, and shares your proposed treatment plan.",
   },
   {
     n: 3,
-    h: "Holistic care, week by week",
-    p: "Nutrition support, supplements where needed, and mind-body coaching for stress and sleep.",
+    h: "Treatment and practical diet guidance",
+    p: "Once you decide to proceed, treatment begins according to the agreed plan. Along with prescribed medicines, we give practical dietary guidance that fits your everyday routine, without unnecessary food restrictions.",
   },
   {
     n: 4,
-    h: "90-day track + continuous support",
-    p: "Weekly follow-ups and personalised plan adjustments tailored to your symptom pattern. Over 90 days, many patients report gradual improvement in bloating, bowel satisfaction, repeated urge, and confidence in daily routine, work and travel.",
+    h: "Regular follow-up and progress monitoring",
+    p: "Our team stays in touch to understand your response, monitor changes in symptoms and bowel habits, address concerns and review your plan when necessary. You are not left to figure things out on your own after starting treatment.",
   },
 ];
 
@@ -194,6 +206,9 @@ export function HomePage() {
                 <span className="font-semibold text-charcoal">~90 days</span> —
                 through personalised Ayurveda, diet, and modern testing.
               </p>
+              <p className="mt-4 max-w-prose text-sm text-charcoal-soft">
+                {HERO_FOUNDED_LINE}
+              </p>
 
               <div className="mt-8 flex flex-wrap gap-3">
                 <button
@@ -209,6 +224,16 @@ export function HomePage() {
               </div>
               <p className="mt-3 text-xs text-charcoal-soft">
                 Reply within 30 minutes · Mon–Sat, 9 AM – 8 PM IST
+              </p>
+              <p className="mt-3 text-sm">
+                <a
+                  href={ASSESSMENT_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => pushEvent({ event: "assessment_form_click", source: "hero" })}
+                >
+                  Prefer to share your details first? Start your gut health assessment →
+                </a>
               </p>
 
               <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-charcoal-soft">
@@ -281,6 +306,7 @@ export function HomePage() {
           <div className="container-page py-16 md:py-20">
             <div className="mb-10 max-w-prose">
               <h2 className="text-h2">Does this sound like you?</h2>
+              <p className="mt-3 text-charcoal-soft">{SYMPTOMS_LEAD}</p>
               <p className="mt-3 text-charcoal-soft">
                 If three or more describe your daily life, an evaluation will help — and it&apos;s free.
               </p>
@@ -390,6 +416,10 @@ export function HomePage() {
           </div>
         </section>
 
+        {/* GUT FACTORS + OTHER HEALTH CHALLENGES (Dr. Kamal's reviewed copy) */}
+        <GutFactorsSection />
+        <MetabolicSection />
+
         {/* 90-DAY OUTCOMES */}
         <section className="bg-white">
           <div className="container-page grid gap-12 py-16 md:grid-cols-12 md:py-20">
@@ -453,20 +483,30 @@ export function HomePage() {
           <div className="container-page border-t border-gray-border py-16 md:py-20">
             <div className="mb-10 max-w-prose">
               <h2 className="text-h2">
-                How we treat IBS — the 4-step IBS Clinic method
+                How IBS Clinic works: from your first assessment to follow-up
               </h2>
               <p className="mt-3 text-charcoal-soft">
-                No guesswork. No rotating doctors. One specialist team, end to end.
+                We follow a structured process so that you know exactly what happens after
+                contacting us. One specialist team, end to end.
               </p>
             </div>
             <Roadmap steps={STEPS} />
-            <div className="mt-10">
+            <div className="mt-10 flex flex-wrap gap-3">
+              <a
+                href={ASSESSMENT_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary"
+                onClick={() => pushEvent({ event: "assessment_form_click", source: "how_it_works" })}
+              >
+                Start Your Gut Health Assessment
+              </a>
               <button
                 type="button"
                 onClick={() => openModal("how_it_works")}
-                className="btn-primary"
+                className="btn-secondary"
               >
-                Start your 90-day plan
+                Book a free evaluation
               </button>
             </div>
           </div>
@@ -535,6 +575,9 @@ export function HomePage() {
               <p className="mt-3 text-charcoal-soft">
                 Reviewed by senior physicians with 18+ years combined IBS specialty experience.
               </p>
+              <p className="mt-3 text-charcoal-soft">
+                {FOUNDER_NOTE} <Link href="/author/kamal/">About Kamal K Khajuria →</Link>
+              </p>
             </div>
             <DoctorCards />
             <div className="mt-8">
@@ -577,9 +620,14 @@ export function HomePage() {
               >
                 Read all 80+ Google reviews →
               </a>
+              {" · "}
+              <Link href="/our-success-stories/">More patient stories →</Link>
             </p>
           </div>
         </section>
+
+        {/* FOR PROFESSIONALS: links to /professional-collaboration/ */}
+        <ProfessionalsStrip />
 
         {/* FAQ */}
         <section className="bg-gray-light">
@@ -607,17 +655,30 @@ export function HomePage() {
         <section className="bg-white">
           <div className="container-page py-16 md:py-20">
             <div className="mb-10 max-w-prose">
-              <h2 className="text-h2">Stop guessing. Start treating.</h2>
+              <h2 className="text-h2">Your digestive health deserves more than trial and error</h2>
               <p className="mt-3 text-charcoal-soft">
-                The free evaluation is the easiest first step you&apos;ll take this year.
+                Share your symptoms and medical history with our team. We will guide you
+                through the assessment and consultation process. The free evaluation is the
+                easiest first step you&apos;ll take this year.
               </p>
-              <button
-                type="button"
-                onClick={() => openModal("final_cta")}
-                className="btn-primary mt-6"
-              >
-                Book Your Free IBS Evaluation
-              </button>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <button
+                  type="button"
+                  onClick={() => openModal("final_cta")}
+                  className="btn-primary"
+                >
+                  Book Your Free IBS Evaluation
+                </button>
+                <a
+                  href={ASSESSMENT_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary"
+                  onClick={() => pushEvent({ event: "assessment_form_click", source: "final_cta" })}
+                >
+                  Start Your Gut Health Assessment
+                </a>
+              </div>
             </div>
             <div className="grid gap-4 md:grid-cols-3">
               <a href={`tel:${PHONE_TEL}`} className="card no-underline">
@@ -661,6 +722,12 @@ export function HomePage() {
           <div className="container-page py-6 text-center text-sm">
             Thousands of patients · 18+ years · 4.7★ Google · Specialist for IBS &amp;
             chronic gut disorders · Mumbai HQ + telehealth pan-India
+          </div>
+        </section>
+
+        <section className="bg-white">
+          <div className="container-page py-6 text-center text-xs text-charcoal-soft">
+            {HOME_DISCLAIMER} <Link href="/medical-disclaimer/">Medical disclaimer</Link>
           </div>
         </section>
 
