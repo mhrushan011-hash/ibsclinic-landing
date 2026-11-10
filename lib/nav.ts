@@ -25,6 +25,9 @@ export const PHONE_DISPLAY = "+91 750 033 4343";
 export const PHONE_TEL = "+917500334343";
 export const WHATSAPP_URL = "https://wa.me/917500334343";
 export const BOOK_HREF = "/book-an-appointment/";
+/** Google Form used for the "Start Your Gut Health Assessment" CTA (patient intake, 2 pages). */
+export const ASSESSMENT_FORM_URL = "https://forms.gle/YZqR24SCpqxivdFc9";
+export const COLLABORATION_HREF = "/professional-collaboration/";
 
 export const COMBO_LINKS: ReadonlyArray<NavLink> = [
   { href: "/products/ibs-c/", label: "IBS-C combo", hint: "Constipation-predominant IBS" },
@@ -64,6 +67,7 @@ export const CLINIC_LINKS: ReadonlyArray<NavLink> = [
   { href: "/science/", label: "The science" },
   { href: "/our-success-stories/", label: "Success stories" },
   { href: "/about/", label: "About us" },
+  { href: COLLABORATION_HREF, label: "For healthcare professionals" },
   { href: "/faq/", label: "FAQ" },
   { href: "/contact/", label: "Contact" },
 ];

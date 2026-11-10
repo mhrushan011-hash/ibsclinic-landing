@@ -28,10 +28,12 @@ const MIGRATION_DATE = "2026-07-09"; // WordPress -> Next.js cutover
 const GUT_PAGES_DATE = "2026-10-11"; // gut-health pages launch + homepage grid
 const PRODUCTS_LIVE_DATE = "2026-07-15"; // combo pages back live, city bios unified
 const RECOVERY_DATE = "2026-11-01"; // Q4 recovery: 13 city pages, gastrocolic page restored
+const KAMAL_UPDATE_DATE = "2026-11-10"; // Dr. Kamal's reviewed copy: homepage + collaboration page
 
 const CORE_PAGES: ReadonlyArray<PageEntry> = [
-  { path: "", changeFrequency: "weekly", priority: 1.0, lastModified: GUT_PAGES_DATE },
+  { path: "", changeFrequency: "weekly", priority: 1.0, lastModified: KAMAL_UPDATE_DATE },
   { path: "about", changeFrequency: "monthly", priority: 0.7, lastModified: MIGRATION_DATE },
+  { path: "professional-collaboration", changeFrequency: "monthly", priority: 0.7, lastModified: KAMAL_UPDATE_DATE },
   { path: "contact", changeFrequency: "monthly", priority: 0.7, lastModified: MIGRATION_DATE },
   { path: "doctors", changeFrequency: "monthly", priority: 0.8, lastModified: PRODUCTS_LIVE_DATE },
   { path: "products", changeFrequency: "monthly", priority: 0.8, lastModified: PRODUCTS_LIVE_DATE },
