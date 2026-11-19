@@ -10,6 +10,10 @@ import { post as post_ibs_home_remedies } from "./posts/ibs-home-remedies";
 import { post as post_ibs_diet_plan } from "./posts/ibs-diet-plan";
 import { post as post_worst_foods_for_ibs } from "./posts/worst-foods-for-ibs";
 import { post as post_process_of_digestion } from "./posts/process-of-digestion";
+import { post as post_ibs_diarrhea } from "./posts/ibs-diarrhea";
+import { post as post_ibs_constipation } from "./posts/ibs-constipation";
+import { post as post_isabgol_for_ibs } from "./posts/isabgol-for-ibs";
+import { post as post_yoga_for_ibs_and_constipation } from "./posts/yoga-for-ibs-and-constipation";
 
 export type { BlogPost, BlogFaq, BlogImage } from "./types";
 
@@ -25,6 +29,10 @@ const ALL_POSTS: ReadonlyArray<BlogPost> = [
   post_ibs_diet_plan,
   post_worst_foods_for_ibs,
   post_process_of_digestion,
+  post_ibs_diarrhea,
+  post_ibs_constipation,
+  post_isabgol_for_ibs,
+  post_yoga_for_ibs_and_constipation,
 ];
 
 export const BLOG_POSTS: Readonly<Record<string, BlogPost>> = Object.fromEntries(
