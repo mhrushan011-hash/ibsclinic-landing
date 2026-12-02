@@ -14,6 +14,10 @@ import { post as post_ibs_diarrhea } from "./posts/ibs-diarrhea";
 import { post as post_ibs_constipation } from "./posts/ibs-constipation";
 import { post as post_isabgol_for_ibs } from "./posts/isabgol-for-ibs";
 import { post as post_yoga_for_ibs_and_constipation } from "./posts/yoga-for-ibs-and-constipation";
+import { post as post_ibs_kya_hai } from "./posts/ibs-kya-hai";
+import { post as post_sibo_symptoms } from "./posts/sibo-symptoms";
+import { post as post_stress_and_ibs } from "./posts/stress-and-ibs";
+import { post as post_ibs_causes } from "./posts/ibs-causes";
 
 export type { BlogPost, BlogFaq, BlogImage } from "./types";
 
@@ -33,6 +37,10 @@ const ALL_POSTS: ReadonlyArray<BlogPost> = [
   post_ibs_constipation,
   post_isabgol_for_ibs,
   post_yoga_for_ibs_and_constipation,
+  post_ibs_kya_hai,
+  post_sibo_symptoms,
+  post_stress_and_ibs,
+  post_ibs_causes,
 ];
 
 export const BLOG_POSTS: Readonly<Record<string, BlogPost>> = Object.fromEntries(

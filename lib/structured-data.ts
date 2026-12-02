@@ -147,6 +147,8 @@ export interface WebPageOptions {
   mainEntity?: JsonLdNode;
   dateModified?: string;
   primaryImage?: string;
+  /** BCP 47 language of the page content. Defaults to "en-IN". */
+  inLanguage?: "en-IN" | "hi-IN";
 }
 
 export function webPageNode(o: WebPageOptions): JsonLdNode {
@@ -156,7 +158,7 @@ export function webPageNode(o: WebPageOptions): JsonLdNode {
     url: absUrl(o.path),
     name: o.name,
     ...(o.description ? { description: o.description } : {}),
-    inLanguage: "en-IN",
+    inLanguage: o.inLanguage ?? "en-IN",
     isPartOf: ref(WEBSITE_ID),
     publisher: ref(ORG_ID),
     ...(o.hasBreadcrumb ? { breadcrumb: ref(breadcrumbId(o.path)) } : {}),

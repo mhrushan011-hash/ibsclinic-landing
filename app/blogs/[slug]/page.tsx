@@ -29,6 +29,12 @@ import {
 const PHONE_DISPLAY = "+91 750 033 4343";
 const PHONE_TEL = "+917500334343";
 
+/** Fixed labels inside the article, per content language. */
+const LABELS = {
+  en: { minRead: "min read", updated: "Updated", reviewedBy: "Medically reviewed by", faq: "Frequently asked questions", writtenBy: "Written by" },
+  hi: { minRead: "मिनट में पढ़ें", updated: "अपडेट", reviewedBy: "चिकित्सकीय समीक्षा:", faq: "अक्सर पूछे जाने वाले सवाल", writtenBy: "लेखक" },
+} as const;
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -54,6 +60,7 @@ export async function generateMetadata({
       description: post.metaDescription,
       type: "article",
       url: `/blogs/${post.slug}/`,
+      locale: post.lang === "hi" ? "hi_IN" : "en_IN",
       publishedTime: post.datePublished,
       modifiedTime: post.dateModified ?? post.datePublished,
       images: post.heroImage
@@ -80,6 +87,7 @@ export default async function BlogPostPage({ params }: PageProps) {
   const related = getRelatedPosts(post.slug, 3);
   const dateModified = post.dateModified ?? post.datePublished;
   const wasUpdated = dateModified !== post.datePublished;
+  const t = LABELS[post.lang ?? "en"];
 
   const path = `/blogs/${post.slug}`;
   const postSchema = graph(
@@ -91,6 +99,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       hasBreadcrumb: true,
       dateModified,
       primaryImage: post.heroImage?.src,
+      inLanguage: post.lang === "hi" ? "hi-IN" : "en-IN",
     }),
     {
       "@type": "BlogPosting",
@@ -109,7 +118,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       publisher: { "@id": ORG_ID },
       datePublished: post.datePublished,
       dateModified,
-      inLanguage: "en-IN",
+      inLanguage: post.lang === "hi" ? "hi-IN" : "en-IN",
       articleSection: post.category,
       mainEntityOfPage: { "@id": absUrl(path) },
       about: IBS_CONDITION,
@@ -133,7 +142,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         <JsonLd data={postSchema} />
 
         {/* HERO */}
-        <section className="bg-green-tint">
+        <section lang={post.lang} className="bg-green-tint">
           <div className="container-page py-12 md:py-16">
             <p className="text-sm font-medium uppercase tracking-wide text-green">
               {post.category}
@@ -153,16 +162,16 @@ export default async function BlogPostPage({ params }: PageProps) {
               <time dateTime={post.datePublished}>{formatDate(post.datePublished)}</time>
               {wasUpdated ? (
                 <>
-                  {" · Updated "}
+                  {` · ${t.updated} `}
                   <time dateTime={dateModified}>{formatDate(dateModified)}</time>
                 </>
               ) : null}
               {" · "}
-              {readingTimeMins(post)} min read
+              {readingTimeMins(post)} {t.minRead}
             </p>
             {reviewer ? (
               <p className="blog-hero__reviewer mt-2 text-sm text-charcoal-soft">
-                Medically reviewed by{" "}
+                {t.reviewedBy}{" "}
                 <Link href="/doctors/" className="font-medium">
                   {reviewer.name}
                 </Link>
@@ -173,7 +182,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         </section>
 
         {/* BODY */}
-        <article className="container-page py-12 md:py-16">
+        <article lang={post.lang} className="container-page py-12 md:py-16">
           <div className="mx-auto max-w-prose">
             {post.heroImage ? (
               <Image
@@ -194,7 +203,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             {post.faq && post.faq.length > 0 && (
               <section className="mt-14">
                 <h2 className="font-heading text-h2 text-charcoal">
-                  Frequently asked questions
+                  {t.faq}
                 </h2>
                 <div className="mt-6 divide-y divide-gray-border rounded-[16px] border border-gray-border bg-white">
                   {post.faq.map((f) => (
@@ -226,7 +235,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                 />
                 <div>
                   <p className="text-xs font-medium uppercase tracking-wide text-green">
-                    Written by
+                    {t.writtenBy}
                   </p>
                   <Link
                     href={`/author/${author.slug}`}
@@ -259,10 +268,10 @@ export default async function BlogPostPage({ params }: PageProps) {
                       <span className="mb-3 inline-block w-fit rounded-full bg-green-tint px-3 py-1 text-xs font-semibold text-green">
                         {r.category}
                       </span>
-                      <h3 className="font-heading text-base text-charcoal">
+                      <h3 lang={r.lang} className="font-heading text-base text-charcoal">
                         {r.title}
                       </h3>
-                      <p className="mt-2 grow text-sm text-charcoal-soft">
+                      <p lang={r.lang} className="mt-2 grow text-sm text-charcoal-soft">
                         {r.excerpt}
                       </p>
                     </Link>

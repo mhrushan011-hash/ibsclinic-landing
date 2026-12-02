@@ -38,6 +38,11 @@ export interface BlogPost {
    * public "Medically reviewed by" claim.
    */
   reviewerSlug?: string;
+  /**
+   * Content language. Omit for English. "hi" renders the post in Devanagari:
+   * lang="hi" on the article (script-aware font), inLanguage hi-IN, og locale hi_IN.
+   */
+  lang?: "hi";
   /** Optional FAQ block rendered as an accordion + FAQPage JSON-LD */
   faq?: ReadonlyArray<BlogFaq>;
   /** Article body as Markdown (rendered via components/article-body.tsx) */

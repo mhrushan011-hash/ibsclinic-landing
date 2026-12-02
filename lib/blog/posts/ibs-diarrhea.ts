@@ -93,7 +93,7 @@ There is rarely a single cause. Usually several of these act together:
 - **An exaggerated after-meal reflex**: eating sets off the [gastrocolic reflex](https://www.ncbi.nlm.nih.gov/books/NBK549888/). Research shows this response is [stronger in people with IBS](https://pubmed.ncbi.nlm.nih.gov/11115818/), which explains the classic "eat and run" pattern. Read more on our [gastrocolic reflex page](/gastrocolic-reflex-dysfunction/).
 - **A past gut infection**: in a review of more than 21,000 people, [about 1 in 10 developed IBS](https://pubmed.ncbi.nlm.nih.gov/28069350/) after infectious gastroenteritis. In India, where food- and water-borne infections are common, many IBS-D stories start with a bad bout of food poisoning or traveller's diarrhea.
 - **Changes in gut bacteria (gut microbiota)**, sometimes after courses of antibiotics.
-- **Stress and the gut-brain axis**: the brain and gut signal each other constantly, so exams, deadlines and family stress can bring on urgency.
+- **Stress and the gut-brain axis**: the brain and gut signal each other constantly, so exams, deadlines and family stress can bring on urgency. Read [how stress affects IBS](/blogs/stress-and-ibs/).
 
 ## Common Triggers of IBS-D Flare-Ups
 
@@ -174,7 +174,7 @@ IBS does not damage the bowel or raise the risk of bowel cancer, according to [M
 
 ### Tests your doctor may suggest
 
-For IBS-D, the ACG guideline recommends a small set of tests, such as a blood test for coeliac disease and a stool test (faecal calprotectin) to rule out inflammation, rather than endless investigations. A gastroenterologist may suggest a colonoscopy or sigmoidoscopy only if you have red-flag symptoms or are older. Other conditions that can mimic IBS-D include lactose intolerance, small intestinal bacterial overgrowth (SIBO), thyroid overactivity and gut infections such as Giardia. Read [IBD vs IBS](/blogs/ibd-vs-ibs/) for how inflammatory bowel disease differs.
+For IBS-D, the ACG guideline recommends a small set of tests, such as a blood test for coeliac disease and a stool test (faecal calprotectin) to rule out inflammation, rather than endless investigations. A gastroenterologist may suggest a colonoscopy or sigmoidoscopy only if you have red-flag symptoms or are older. Other conditions that can mimic IBS-D include lactose intolerance, [small intestinal bacterial overgrowth (SIBO)](/blogs/sibo-symptoms/), thyroid overactivity and gut infections such as Giardia. Read [IBD vs IBS](/blogs/ibd-vs-ibs/) for how inflammatory bowel disease differs.
 
 ## Living With IBS-D: Practical Tips
 

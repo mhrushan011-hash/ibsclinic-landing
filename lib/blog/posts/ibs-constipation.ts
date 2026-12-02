@@ -94,7 +94,8 @@ IBS-C is more common in women. A [large analysis](https://pubmed.ncbi.nlm.nih.go
 - **A sensitive gut**: stretching from stool and gas is felt as pain (visceral hypersensitivity).
 - **Pelvic floor muscles that do not relax**: in some people the muscles tighten instead of opening when they push. This is called dyssynergic defecation and makes stool hard to pass however soft it is. Read about [pelvic floor dysfunction](/pelvic-floor-dysfunction/).
 - **A weak after-meal reflex**: the [gastrocolic reflex](/gastrocolic-reflex-dysfunction/) normally triggers the urge to go after eating. When it is weak or ignored, the natural rhythm is lost.
-- **Gut-brain signalling and stress**: anxiety and long working days often go with IBS-C flare-ups.
+- **Gut-brain signalling and stress**: anxiety and long working days often go with IBS-C flare-ups. See [stress, anxiety and IBS](/blogs/stress-and-ibs/).
+- **Methane-producing gut microbes**: an overgrowth of these, once called "methane SIBO", is linked with constipation and bloating. Read about [SIBO symptoms and breath tests](/blogs/sibo-symptoms/).
 - **Habits**: ignoring the urge, low water intake, long hours of sitting and irregular meals all add up.
 
 ### Rule out other causes

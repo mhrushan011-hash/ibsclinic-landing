@@ -57,10 +57,10 @@ export default function BlogHubPage() {
                     <span className="mb-3 inline-block w-fit rounded-full bg-green-tint px-3 py-1 text-xs font-semibold text-green">
                       {post.category}
                     </span>
-                    <h2 className="font-heading text-lg text-charcoal">
+                    <h2 lang={post.lang} className="font-heading text-lg text-charcoal">
                       {post.title}
                     </h2>
-                    <p className="mt-2 grow text-sm text-charcoal-soft">
+                    <p lang={post.lang} className="mt-2 grow text-sm text-charcoal-soft">
                       {post.excerpt}
                     </p>
                     <p className="mt-4 border-t border-gray-border pt-3 text-xs text-charcoal-soft">
