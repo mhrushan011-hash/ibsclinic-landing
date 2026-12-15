@@ -168,5 +168,9 @@ IBS does not damage the bowel or raise the risk of bowel cancer, according to [M
 5. **Dinner**: early and light, with cooked vegetables. Walk for 15 minutes afterwards.
 6. **Bedtime**: isabgol if your doctor advises it, with a full glass of water.
 
-IBS constipation is common and very treatable once the plan matches your type. If straining, bloating and laxative use are a daily struggle, [book a free IBS evaluation](/book-an-appointment/) and our doctors will build a plan around your gut, diet and routine.`,
+IBS constipation is common and very treatable once the plan matches your type. If straining, bloating and laxative use are a daily struggle, [book a free IBS evaluation](/book-an-appointment/) and our doctors will build a plan around your gut, diet and routine.
+
+**Related reading:** [कब्ज़ का इलाज (Kabz ka Ilaj, Hindi)](/blogs/kabz-ka-ilaj/) and [how IBS is diagnosed](/blogs/ibs-test-and-diagnosis/).
+
+**Also useful:** [banana and papaya for constipation](/blogs/banana-and-papaya-for-constipation/) and [pelvic floor dysfunction symptoms](/blogs/pelvic-floor-dysfunction-symptoms/).`,
 };

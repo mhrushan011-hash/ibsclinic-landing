@@ -1,54 +1,185 @@
 import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
-  "slug": "ibs-symptoms",
-  "title": "IBS Symptoms: Complete Guide to Recognition, Management, and When to Seek Care",
-  "metaTitle": "IBS Symptoms: Recognition, Management & When to Seek Care | IBS Clinic",
-  "metaDescription": "All the symptoms IBS can cause — gut and beyond — how they differ in women and men, what a flare feels like, how to calm it, and red flags to act on.",
-  "excerpt": "Every IBS symptom, from pain and bloating to backache and bladder urgency, how symptoms differ in women and men, calming a flare, and red flags.",
-  "authorSlug": "kamal",
-  "category": "Symptoms",
-  "datePublished": "2025-09-01",
-  "dateModified": "2026-11-01",
-  "faq": [
+  slug: "ibs-symptoms",
+  title: "IBS Symptoms: Signs of Irritable Bowel Syndrome and When to See a Doctor",
+  metaTitle: "IBS Symptoms: 12 Signs, Flare-Ups & Red Flags | IBS Clinic",
+  metaDescription:
+    "IBS symptoms include belly pain, bloating, constipation or diarrhoea. See the full list, symptoms by type, what a flare feels like and the warning signs.",
+  excerpt:
+    "The full list of IBS symptoms, how they differ by type, what a flare feels like, how to calm it, and the warning signs that are not IBS.",
+  authorSlug: "kamal",
+  category: "Symptoms",
+  datePublished: "2025-09-01",
+  dateModified: "2026-12-14",
+  faq: [
     {
-      "q": "What are the first signs of IBS?",
-      "a": "The first signs are usually cramping belly pain that eases after a bowel movement, bloating that worsens through the day, and a change in bowel habits — constipation, diarrhea or both — lasting weeks or months."
+      q: "What are the first signs of IBS?",
+      a: "Usually cramping belly pain linked to passing stool, bloating that builds through the day, and a change in bowel habit (constipation, diarrhoea or both) that keeps coming back over weeks or months.",
     },
     {
-      "q": "What is the biggest symptom of IBS?",
-      "a": "Recurrent abdominal pain linked to bowel movements is the defining symptom. Doctors diagnose IBS when this pain occurs at least one day a week over three months, together with a change in stool frequency or form."
+      q: "What is the main symptom of IBS?",
+      a: "Recurrent abdominal pain linked to bowel movements. The Rome IV criteria require it on at least one day a week over three months, along with a change in how often you go or how your stool looks.",
     },
     {
-      "q": "What is an IBS attack?",
-      "a": "An IBS attack is a flare lasting hours to days, with stronger cramps, urgency or a blocked feeling, and bloating, often with relief after a bowel movement. Common triggers are heavy meals, stress, poor sleep and certain foods."
+      q: "What is an IBS attack?",
+      a: "A flare lasting hours to days, with stronger cramps, urgency or a blocked feeling, and bloating. Heavy meals, stress, poor sleep and certain foods are common triggers.",
     },
     {
-      "q": "What are IBS symptoms in women?",
-      "a": "Women more often have constipation-predominant IBS with bloating, cramping and pelvic pain, and symptoms often change around periods, pregnancy and menopause. Women are about 1.7 times as likely as men to have IBS."
+      q: "Can IBS cause back pain or bladder problems?",
+      a: "Yes. The NHS lists backache and bladder symptoms, such as needing to pass urine often, sudden urges or feeling you have not emptied, among the symptoms of IBS.",
     },
     {
-      "q": "Can IBS cause back pain or bladder problems?",
-      "a": "Yes. The NHS lists backache and bladder symptoms — needing to pass urine often, sudden urges, or feeling you haven't emptied — among the symptoms of IBS."
+      q: "Is mucus in stool normal with IBS?",
+      a: "Clear or white mucus is common in IBS. Mucus with blood, fever or weight loss is not typical and should be checked by a doctor.",
     },
     {
-      "q": "How can I relieve IBS pain quickly?",
-      "a": "Apply heat to your belly, sip peppermint or ginger tea, take slow deep breaths, walk gently and eat small, plain meals. Peppermint oil capsules can help some people. If pain is severe or comes with red-flag symptoms, see a doctor."
+      q: "How can I tell if it is IBS or something else?",
+      a: "You cannot tell from symptoms alone. A doctor matches your pattern against the IBS criteria and runs a few tests to rule out coeliac disease, inflammatory bowel disease, infection and anaemia.",
     },
     {
-      "q": "Is mucus in stool normal with IBS?",
-      "a": "Clear or white mucus is common in IBS. Mucus mixed with blood, or with fever and weight loss, is not typical of IBS and should be checked by a doctor."
+      q: "Can IBS be cured permanently?",
+      a: "IBS has no single one-time cure, but many people bring their symptoms under control with the right mix of diet, lifestyle and treatment, and go long periods without flares.",
     },
-    {
-      "q": "Can IBS be cured permanently?",
-      "a": "IBS has no single one-time cure, but most people bring their symptoms under control with the right combination of diet, lifestyle and treatment, and many go long periods without flares."
-    }
   ],
-  "bodyMarkdown": "## TL;DR: IBS Symptoms Key Takeaways\n\n**Core symptoms:** belly pain linked to bowel movements, bloating, and constipation, diarrhea or both.\n\n**Beyond the gut:** tiredness, nausea, backache, needing to pass urine often and pelvic pain are all recognised IBS symptoms.\n\n**Women vs men:** women are about 1.7 times as likely to have IBS and more often have the constipation type; men more often have the diarrhea type.\n\n**IBS attack:** a few hours to days of stronger cramps, urgency or blockage and bloating, often after a trigger.\n\n**When to seek care:** blood in your stool, weight loss you can't explain, symptoms that wake you at night, a lump in your belly, or symptoms starting after 50.\n\nIBS symptoms are real, common and often misunderstood — by patients and sometimes by doctors. This guide lists every symptom IBS can cause, how they differ in women and men, what a flare feels like and how to calm one, and the warning signs that mean something else needs checking.\n\n## Common Symptoms of IBS\n\n### Abdominal Symptoms\n\n- **Cramping pain or discomfort** that usually eases, or sometimes worsens, after opening your bowels. Doctors diagnose IBS when this pain happens on at least one day a week over three months, linked to a change in how often you go or how your stool looks ([Rome IV criteria](https://pubmed.ncbi.nlm.nih.gov/27144627/))\n- **Bloating**, typically mild in the morning and worse by evening\n- **Visible distension** — a swollen belly that may need looser clothes by night\n\n### Bowel Habit Changes\n\n- **Constipation (IBS-C):** hard or lumpy stools (Bristol type 1–2), straining, [incomplete evacuation](/incomplete-evacuation/)\n- **Diarrhea (IBS-D):** loose, urgent stools (type 6–7), often in the morning or after meals, and fear of accidents\n- **IBS-Mixed:** alternating constipation and diarrhea\n- **IBS-U:** a pattern that fits none of these, but with pain and bloating\n\nYour pattern decides your subtype — see [types of IBS](/blogs/types-of-ibs/) for how doctors work it out.\n\n### Additional Physical Symptoms\n\n- Gas, wind and loud rumbling\n- Mucus in the stool (clear or white, not blood)\n- A feeling that you haven't emptied fully\n- Nausea during flare-ups\n\n## Other Symptoms of IBS You Might Not Link to Your Gut\n\nThe [NHS lists](https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/) several symptoms beyond the bowel that many patients never mention to their doctor:\n\n- **Tiredness and a lack of energy**\n- **Feeling sick (nausea)**\n- **Backache**\n- **Bladder problems** — needing to pass urine often, sudden urges, or feeling the bladder hasn't emptied\n- **Bowel incontinence** — not always being able to control when you go\n- **Pelvic pain**\n\nMany people also describe brain fog, poor sleep, headaches, and anxiety or low mood. These are linked to the same gut–brain signalling that drives IBS, not \"all in the mind\".\n\n## IBS Symptoms in Women vs Men\n\nIn a [meta-analysis of community studies](https://pubmed.ncbi.nlm.nih.gov/22613905/), women were about **1.7 times** as likely as men to have IBS. Among people with IBS, women were more likely to have the constipation type, and men the diarrhea type.\n\n| Aspect | Women | Men |\n|--------|-------|-----|\n| How common | About 1.7 times more common | Less common |\n| Typical subtype | IBS-C more likely | IBS-D more likely |\n| Hormones | Symptoms often change around periods, in pregnancy and at menopause | Little hormonal influence |\n| Common complaints | Bloating, constipation, cramping, pelvic pain | Urgency and loose stools |\n| Linked conditions | Pelvic floor problems, painful periods, fibromyalgia | Stress-related flares |\n\nMany women notice looser stools and more pain just before or during their period. Straining and a feeling of blockage can point to a [pelvic floor problem](/pelvic-floor-dysfunction/), which needs different treatment from IBS alone.\n\n**Women over 50:** new, persistent bloating should always be checked by a doctor rather than assumed to be IBS, because it can occasionally be an early sign of ovarian problems.\n\n## What an IBS Flare-Up Feels Like\n\nAn **IBS attack** or flare usually builds over hours and can last from a few hours to several days:\n\n- Stronger, wave-like cramps, often low in the belly\n- A sudden urge to go (IBS-D), or a heavy, blocked feeling (IBS-C)\n- Bloating that makes your belly visibly swell\n- Relief, or partial relief, after a bowel movement\n- Tiredness and feeling drained afterwards\n\nCommon triggers are a heavy or fatty meal, [high-FODMAP foods](/blogs/worst-foods-for-ibs/), a stressful week, poor sleep, travel, and for many women the days around a period.\n\n## How to Calm IBS Symptoms During a Flare\n\nThese steps ease most flares. They are not a substitute for a proper plan if flares keep coming back:\n\n- **Heat:** a hot water bottle or heating pad on the belly relaxes gut muscle cramps\n- **Peppermint or ginger tea**; peppermint oil capsules are suggested for overall IBS symptoms in the [ACG guideline](https://pubmed.ncbi.nlm.nih.gov/33315591/)\n- **Eat small and plain:** rice, poha, boiled potato, a firm banana; skip fried food, onion, garlic and milk until it settles\n- **Slow breathing:** five minutes of deep belly breathing calms the gut–brain stress response\n- **A gentle walk** helps trapped gas move\n- **For IBS-D:** loperamide can help in the short term; **for IBS-C:** soluble fibre such as isabgol with plenty of water — ask your doctor before relying on either regularly\n\nMore options are in our guides to [IBS home remedies](/blogs/ibs-home-remedies/) and [medicine for IBS](/blogs/medicine-for-ibs/).\n\n## What Causes IBS Symptoms?\n\nIBS symptoms come from a gut that is more sensitive and moves differently, driven by miscommunication between the gut's own nervous system and the brain. Changes in gut bacteria, a past gut infection, food triggers and stress all play a part. Read [what is IBS](/blogs/what-is-ibs/) for the full explanation.\n\n## Red Flag Symptoms: When to Seek Immediate Medical Attention\n\nThese are **not** typical of IBS and need prompt medical review:\n\n- Blood in your stool, black stools or bloody diarrhea\n- Weight loss you can't explain\n- Diarrhea that wakes you from sleep\n- A lump or swelling in your belly\n- Severe pain not relieved by passing stool, or fever\n- Persistent vomiting\n- Iron deficiency anaemia\n- Symptoms that start after 50, or a family history of bowel cancer, coeliac disease or inflammatory bowel disease\n\n## How Doctors Check Your Symptoms\n\nA doctor diagnoses IBS from your symptom pattern, a medical history and a physical examination, plus a small number of tests to rule out look-alike conditions. The [ACG guideline](https://pubmed.ncbi.nlm.nih.gov/33315591/) recommends this \"positive diagnosis\" approach rather than endless investigations. Depending on your symptoms, tests may include:\n\n- **Blood tests:** blood count, inflammation markers and coeliac antibodies\n- **Stool tests:** faecal calprotectin (to rule out [inflammatory bowel disease](/blogs/ibd-vs-ibs/)) and tests for infection or parasites\n- **Colonoscopy:** only if you have red-flag symptoms or are in an age group that needs screening\n\n## When to Consult a Specialist\n\n- Symptoms have lasted more than three months\n- They are affecting your work, travel, sleep or social life\n- Over-the-counter remedies haven't helped, or help less and less\n- Your usual pattern has changed\n- You are cutting out more and more foods out of fear\n\n### Specialist Care Team\n\n- **Gastroenterologist or IBS specialist** – diagnosis and medicines\n- **Dietitian** – identifying food triggers (for example the low-FODMAP diet)\n- **Psychologist** – CBT and gut-directed therapies for the gut–brain link\n- **Physiotherapist** – pelvic floor problems\n\n## Evidence-Based Management of IBS Symptoms\n\n### Diet & Lifestyle\n\n- Identify and reduce your [trigger foods](/blogs/worst-foods-for-ibs/) (often high-FODMAP foods, milk, fatty food)\n- Regular meals, eaten slowly; enough water\n- Soluble fibre such as isabgol, increased gradually\n- Regular activity — walking, yoga — and stress management\n- Consistent sleep, ideally 7–9 hours\n\n### Medications\n\n- **IBS-C:** osmotic laxatives such as PEG, lubiprostone, linaclotide\n- **IBS-D:** loperamide, rifaximin, eluxadoline\n- **Pain:** [antispasmodics](/blogs/medicine-for-ibs/) and peppermint oil\n- **Ongoing pain:** low-dose tricyclic antidepressants, which calm gut nerve signalling ([ACG](https://pubmed.ncbi.nlm.nih.gov/33315591/))\n\n## IBS Symptoms in Hindi (Patient-Friendly Terms)\n\n- पेट में दर्द / मरोड़ (Abdominal pain / cramps)\n- पेट फूलना (Bloating)\n- कब्ज़ (Constipation)\n- दस्त (Diarrhea)\n- गैस की समस्या (Gas problems)\n- मल में आंव (Mucus in stool)\n- पेट पूरा साफ़ न होना (Incomplete evacuation)\n\n## Prognosis & Long-Term Outlook\n\nIBS is usually long-term and symptoms come and go. It does not damage the bowel and does not raise the risk of bowel cancer, according to [Mayo Clinic](https://www.mayoclinic.org/diseases-conditions/irritable-bowel-syndrome/symptoms-causes/syc-20360016). Most people find a combination of diet, lifestyle and treatment that keeps symptoms under control, and early, consistent care makes that more likely.\n\n## Conclusion\n\nIBS symptoms can be confusing, frustrating and disruptive, but recognising your pattern is the first step to treating it properly. Whether you live with constipation and the [gastrocolic reflex pattern](/incomplete-evacuation/), hormone-linked IBS, or stress-driven diarrhea, a structured plan brings lasting relief. If you're not sure where to start, [book a free IBS evaluation](/book-an-appointment/).\n\n**Related reading:** If your stool looks normal but you never feel fully clear, read about [incomplete evacuation](/incomplete-evacuation/) and why the [belly bloats in the evening](/gas-and-bloating/).",
-  "heroImage": {
-    "src": "/figures/ibs-symptoms/ibs-symptoms.webp",
-    "alt": "Woman holding her stomach with IBS symptoms: abdominal pain, bloating and discomfort",
-    "width": 1200,
-    "height": 800
-  }
+  bodyMarkdown: `## IBS symptoms at a glance
+
+Irritable bowel syndrome (IBS) symptoms usually include:
+
+1. Belly pain or cramps linked to passing stool
+2. Bloating
+3. A visibly swollen tummy
+4. Constipation
+5. Diarrhoea
+6. Constipation and diarrhoea by turns
+7. Urgency to reach a toilet
+8. A feeling of incomplete emptying
+9. Excess gas and rumbling
+10. Mucus in the stool
+11. Nausea
+12. Tiredness, backache or bladder symptoms
+
+Nobody needs to have all of them. **Pain linked to your bowel movements, with a change in bowel habit, is the core pattern.** Symptoms often come and go.
+
+## The main IBS symptoms
+
+### Belly pain and cramps
+
+The pain can be anywhere in the belly, often lower down. It may ease, or sometimes worsen, after you pass stool. Under the [Rome IV criteria](https://pubmed.ncbi.nlm.nih.gov/27144627/), doctors look for pain on at least one day a week over three months, linked to a change in how often you go or how your stool looks.
+
+### Bloating and swelling
+
+Bloating is often mild in the morning and worse by evening. Some people need looser clothes by night. If this is your main complaint, read about [gas and bloating](/gas-and-bloating/).
+
+### Changes in your bowel habit
+
+- **Constipation:** hard or lumpy stools, straining, [incomplete evacuation](/incomplete-evacuation/)
+- **Diarrhoea:** loose, urgent stools, often in the morning or after meals
+- **Both:** days of one, then the other
+
+## IBS symptoms by type
+
+Your stool pattern on symptom days decides your [type of IBS](/blogs/types-of-ibs/).
+
+| Type | What stands out | Read more |
+|---|---|---|
+| IBS-C | Hard stools, straining, heaviness, bloating | [IBS with constipation](/blogs/ibs-constipation/) |
+| IBS-D | Loose stools, urgency, cramps after meals | [IBS with diarrhoea](/blogs/ibs-diarrhea/) |
+| IBS-M | Swings between hard and loose | [Types of IBS](/blogs/types-of-ibs/) |
+| IBS-U | Pain and bloating without a clear stool pattern | [Types of IBS](/blogs/types-of-ibs/) |
+
+## Symptoms beyond the gut
+
+The [NHS lists](https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/) symptoms that many patients never connect with the bowel:
+
+- Tiredness and low energy
+- Feeling sick
+- Backache
+- Bladder problems: passing urine often, sudden urges, or feeling the bladder has not emptied
+- Not always being able to control when you go
+
+Some people also describe poor sleep, headaches, anxiety or low mood. The gut and brain signal each other all the time, which is why [stress and IBS](/blogs/stress-and-ibs/) feed each other. This does not mean the symptoms are "all in the mind".
+
+## IBS symptoms in women
+
+Women are [more likely to have IBS](https://pubmed.ncbi.nlm.nih.gov/22613905/) than men and more often have the constipation type. Many notice more pain, bloating or loose stools around their period. Severe period pain, or new, persistent bloating after 50, needs its own check.
+
+Read the full guide: [IBS symptoms in women: periods, pregnancy and hormones](/blogs/ibs-symptoms-in-women/).
+
+## What an IBS flare-up feels like
+
+A flare usually builds over hours and can last from a few hours to several days:
+
+- Stronger, wave-like cramps
+- A sudden urge to go, or a heavy, blocked feeling
+- Bloating that makes the belly swell
+- Partial relief after passing stool
+- Feeling drained afterwards
+
+Common triggers are a heavy or fatty meal, [high-FODMAP foods](/blogs/worst-foods-for-ibs/), a stressful week, poor sleep, travel and, for many women, the days around a period.
+
+## How to calm symptoms during a flare
+
+These steps help many people. They are not a substitute for a plan if flares keep returning.
+
+- **Warmth:** a hot water bottle on the belly
+- **Peppermint:** tea, or capsules, which the [ACG guideline](https://pubmed.ncbi.nlm.nih.gov/33315591/) suggests for overall IBS symptoms
+- **Small, plain meals:** rice, poha, boiled potato, a firm banana; leave fried food, onion, garlic and milk until things settle
+- **Slow breathing** for five minutes
+- **A gentle walk** to help gas move
+
+Ask your doctor before using any medicine or fibre powder regularly. More options: [IBS home remedies](/blogs/ibs-home-remedies/) and [medicine for IBS](/blogs/medicine-for-ibs/).
+
+## Why IBS causes these symptoms
+
+The gut in IBS tends to be more sensitive and to move faster or slower than usual, with disturbed signalling between gut and brain. Past gut infection, gut bacteria, food and stress can all play a part. See [what causes IBS](/blogs/ibs-causes/) and [what is IBS](/blogs/what-is-ibs/).
+
+## Red flags: symptoms that are not IBS
+
+See a doctor promptly if you have any of these:
+
+- Blood in your stool, black stools or bloody diarrhoea
+- Weight loss you cannot explain
+- Diarrhoea that wakes you from sleep
+- A lump or swelling in your belly
+- Severe pain not eased by passing stool, or fever
+- Persistent vomiting
+- Iron deficiency anaemia
+- Symptoms that start after 50, or a family history of bowel cancer, coeliac disease or inflammatory bowel disease
+
+According to [Mayo Clinic](https://www.mayoclinic.org/diseases-conditions/irritable-bowel-syndrome/symptoms-causes/syc-20360016), IBS does not change bowel tissue or raise the risk of bowel cancer. That is why these signs need a separate explanation.
+
+## How doctors check your symptoms
+
+There is no single IBS test. A doctor uses your symptom pattern, history and examination, plus a few blood or stool tests to rule out look-alike conditions such as coeliac disease and [inflammatory bowel disease](/blogs/ibd-vs-ibs/). Read [how IBS is diagnosed](/blogs/ibs-test-and-diagnosis/).
+
+## When to get help
+
+- Symptoms have lasted more than three months
+- They affect work, travel, sleep or social life
+- Over-the-counter remedies have stopped helping
+- Your usual pattern has changed
+- You are cutting out more and more foods out of fear
+
+Care may involve a gastroenterologist, a dietitian, a psychologist and, for straining or blocked feelings, a pelvic floor physiotherapist. The [IBS treatment guide](/blogs/ibs-treatment-guide/) explains the options, and you can [book a free IBS evaluation](/book-an-appointment/).
+
+## IBS symptoms in Hindi
+
+- पेट में दर्द या मरोड़ (abdominal pain)
+- पेट फूलना (bloating)
+- कब्ज़ (constipation)
+- दस्त (diarrhoea)
+- गैस (gas)
+- मल में आंव (mucus)
+- पेट पूरा साफ़ न होना (incomplete evacuation)
+
+हिंदी में पूरा लेख: [IBS क्या है?](/blogs/ibs-kya-hai/) और [कब्ज़ का इलाज](/blogs/kabz-ka-ilaj/)।
+
+**Related reading:** [IBS pain location](/blogs/ibs-pain-location/), [is IBS dangerous?](/blogs/is-ibs-dangerous/) and [gas pain in chest](/blogs/gas-pain-in-chest/).`,
+  heroImage: {
+    src: "/figures/ibs-symptoms/ibs-symptoms.webp",
+    alt: "Woman holding her stomach with IBS symptoms: abdominal pain, bloating and discomfort",
+    width: 1200,
+    height: 800,
+  },
 };

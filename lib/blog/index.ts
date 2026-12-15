@@ -18,6 +18,18 @@ import { post as post_ibs_kya_hai } from "./posts/ibs-kya-hai";
 import { post as post_sibo_symptoms } from "./posts/sibo-symptoms";
 import { post as post_stress_and_ibs } from "./posts/stress-and-ibs";
 import { post as post_ibs_causes } from "./posts/ibs-causes";
+import { post as post_ibs_symptoms_in_women } from "./posts/ibs-symptoms-in-women";
+import { post as post_ibs_test_and_diagnosis } from "./posts/ibs-test-and-diagnosis";
+import { post as post_kabz_ka_ilaj } from "./posts/kabz-ka-ilaj";
+import { post as post_gas_pain_in_chest } from "./posts/gas-pain-in-chest";
+import { post as post_pet_mein_gas } from "./posts/pet-mein-gas-ka-ilaj";
+import { post as post_probiotics } from "./posts/probiotics-for-ibs";
+import { post as post_banana_papaya } from "./posts/banana-and-papaya-for-constipation";
+import { post as post_curable } from "./posts/is-ibs-curable";
+import { post as post_dangerous } from "./posts/is-ibs-dangerous";
+import { post as post_pain_location } from "./posts/ibs-pain-location";
+import { post as post_pelvic_floor } from "./posts/pelvic-floor-dysfunction-symptoms";
+import { post as post_triphala } from "./posts/triphala-for-ibs";
 
 export type { BlogPost, BlogFaq, BlogImage } from "./types";
 
@@ -41,6 +53,18 @@ const ALL_POSTS: ReadonlyArray<BlogPost> = [
   post_sibo_symptoms,
   post_stress_and_ibs,
   post_ibs_causes,
+  post_ibs_symptoms_in_women,
+  post_ibs_test_and_diagnosis,
+  post_kabz_ka_ilaj,
+  post_gas_pain_in_chest,
+  post_pet_mein_gas,
+  post_probiotics,
+  post_banana_papaya,
+  post_curable,
+  post_dangerous,
+  post_pain_location,
+  post_pelvic_floor,
+  post_triphala,
 ];
 
 export const BLOG_POSTS: Readonly<Record<string, BlogPost>> = Object.fromEntries(

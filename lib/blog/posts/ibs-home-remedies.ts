@@ -3,17 +3,17 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "ibs-home-remedies",
   title:
-    "IBS Home Remedies: 12 Practical Indian Ways to Manage Gas, Bloating, Constipation and Loose Motions",
-  metaTitle: "IBS Home Remedies: 12 Practical Indian Ways | IBS Clinic",
+    "Indian Home Remedies for IBS: 12 Practical Ways to Ease Gas, Bloating, Constipation and Loose Motions",
+  metaTitle: "12 Indian Home Remedies for IBS (Irritable Bowel Syndrome)",
   metaDescription:
-    "Indian home remedies for IBS, plus diet and lifestyle habits that may help manage gas, bloating, constipation and loose motions, and when they are not enough.",
+    "Ajwain, jeera, ginger, saunf, methi, isabgol, peppermint and more: 12 Indian home remedies for IBS, which have evidence, and when you need a doctor.",
   excerpt:
     "Indian home remedies for IBS, plus diet and lifestyle habits that may help manage gas, bloating, constipation and loose motions.",
   authorSlug: "dr-nishikant-dwivedi",
   reviewerSlug: "kamal",
   category: "Home Remedies",
   datePublished: "2025-10-12",
-  dateModified: "2026-11-10",
+  dateModified: "2026-12-14",
   faq: [
     {
       q: "Can IBS be managed with home remedies?",
@@ -60,7 +60,15 @@ export const post: BlogPost = {
       a: "Because IBS can involve altered gut sensitivity, bowel movement and gut–brain communication. A home remedy may provide temporary comfort without addressing the factors contributing to recurring symptoms.",
     },
   ],
-  bodyMarkdown: `**Simple Indian home practices, dietary adjustments and lifestyle habits that may help manage IBS symptoms.**
+  bodyMarkdown: `**The most useful home remedies for irritable bowel syndrome (IBS) are soluble fibre such as isabgol, enteric-coated peppermint oil, regular meals, daily walking and a food diary.** Kitchen remedies like ajwain, jeera, ginger, saunf and methi may comfort some people, but none of them cures IBS.
+
+| Your main problem | Try first | Evidence |
+|---|---|---|
+| Constipation | Isabgol (psyllium) with enough water | Supported for IBS |
+| Cramps and belly pain | Enteric-coated peppermint oil; warm compress | Peppermint oil has some; warmth is for comfort |
+| Gas and bloating | Food diary; ajwain or jeera water if they suit you | Kitchen waters are traditional, not proven |
+| Loose motions | Fluids and ORS; smaller meals | For replacing fluid, not for treating IBS |
+| Flares with stress | Slow breathing and walking | Activity has trial support |
 
 Do you frequently experience gas, bloating, abdominal discomfort, constipation or loose motions despite trying different home remedies? Perhaps you have tried ajwain water, jeera water, ginger tea, warm water or several herbal preparations, but your symptoms keep returning. This is a common experience among people living with Irritable Bowel Syndrome (IBS).
 
@@ -81,7 +89,7 @@ Maintaining adequate hydration is important for normal digestive function. It is
 
 Warm water may feel soothing, but there is no strong evidence that it independently cures IBS or improves bowel motility.
 
-## 2. Ajwain Water for Digestive Discomfort
+## 2. Is Ajwain Good for IBS?
 
 Ajwain (carom seeds) is traditionally used in Indian households for digestive discomfort. Some people find ajwain water soothing after meals, but strong clinical evidence supporting it as an IBS treatment is lacking. You may use it as a mild traditional beverage if tolerated, but do not depend on it to treat persistent bloating or abdominal pain.
 
@@ -198,13 +206,11 @@ There is no single diet suitable for everyone with IBS. Some people experience s
 
 The restrictive phase should generally not exceed 4–6 weeks without reassessment and dietary guidance. Avoid permanently eliminating multiple food groups without understanding your nutritional requirements. Our [IBS diet plan](/blogs/ibs-diet-plan/) and the list of [worst foods for IBS](/blogs/worst-foods-for-ibs/) can help.
 
-## More Indian Kitchen Remedies People Ask About: Fenugreek and Fennel
-
-### Fenugreek (methi) for IBS
+## Is Fenugreek (Methi) Good for IBS?
 
 Fenugreek seeds contain soluble fibre, and soaked seeds are a traditional morning remedy in many Indian homes. There is no strong clinical evidence that fenugreek treats IBS. Because a sudden increase in fibre can increase gas and bloating, start with a small amount and stop if your symptoms worsen.
 
-### Fennel seeds (saunf) for IBS
+## Are Fennel Seeds (Saunf) Good for IBS?
 
 Fennel seeds are traditionally chewed after meals or taken as a tea for digestive comfort. Evidence for fennel as an IBS treatment is limited, so treat it as a mild traditional habit, not a treatment, and avoid it if it aggravates your symptoms.
 

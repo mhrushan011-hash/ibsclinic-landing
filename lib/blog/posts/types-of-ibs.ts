@@ -1,54 +1,205 @@
 import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
-  "slug": "types-of-ibs",
-  "title": "Understanding the Different Types of IBS Disease and What They Mean for Your Treatment",
-  "metaTitle": "Types of IBS: What Each Type Means for Symptoms & Treatment | IBS Clinic",
-  "metaDescription": "The 4 types of IBS (IBS-C, IBS-D, IBS-M, IBS-U), how the Bristol stool chart decides your type, shared symptoms, flare-up triggers and treatment by type.",
-  "excerpt": "The four IBS subtypes, how the Bristol Stool Chart and Rome IV decide your type, symptoms every type shares, flare-up triggers and treatment by subtype.",
-  "authorSlug": "dr-nishikant-dwivedi",
-  "category": "IBS Basics",
-  "datePublished": "2025-09-09",
-  "dateModified": "2026-11-01",
-  "faq": [
+  slug: "types-of-ibs",
+  title: "Types of IBS: IBS-C, IBS-D, IBS-M and IBS-U Explained",
+  metaTitle: "Types of IBS: IBS-C, IBS-D, IBS-M & IBS-U Explained",
+  metaDescription:
+    "There are 4 types of IBS: IBS-C (constipation), IBS-D (diarrhoea), IBS-M (mixed) and IBS-U. Compare symptoms, find your type with the Bristol chart and see treatment.",
+  excerpt:
+    "The four types of IBS compared: symptoms of IBS-C, IBS-D, IBS-M and IBS-U, how your stool decides the type, and what treatment changes.",
+  authorSlug: "dr-nishikant-dwivedi",
+  category: "IBS Basics",
+  datePublished: "2025-09-09",
+  dateModified: "2026-12-14",
+  faq: [
     {
-      "q": "What are the 4 types of IBS?",
-      "a": "The four types of IBS are IBS-C (constipation-predominant), IBS-D (diarrhea-predominant), IBS-M (mixed, alternating between the two) and IBS-U (unclassified, when the pattern fits none of the others). The type is based on stool form on the days your bowels are abnormal."
+      q: "What are the 4 types of IBS?",
+      a: "IBS-C (mostly constipation), IBS-D (mostly diarrhoea), IBS-M (both, mixed) and IBS-U (unclassified). The type depends on the form of your stool on the days your bowels are abnormal.",
     },
     {
-      "q": "How do I know which type of IBS I have?",
-      "a": "Keep a two-week stool diary using the Bristol Stool Chart. If 25% or more of abnormal stools are hard (types 1–2) you likely have IBS-C; if 25% or more are loose (types 6–7), IBS-D; if both, IBS-M. A doctor confirms the diagnosis and rules out other conditions."
+      q: "What is IBS-D?",
+      a: "IBS-D is irritable bowel syndrome with mostly diarrhoea: a quarter or more of abnormal stools are loose or watery and less than a quarter are hard, with belly pain and often urgency after meals.",
     },
     {
-      "q": "What is type 7 poop in IBS?",
-      "a": "Type 7 on the Bristol Stool Chart is entirely watery stool with no solid pieces. Frequent type 6–7 stools point towards IBS-D. Sudden watery diarrhea with fever, blood or severe pain is not typical IBS and needs prompt medical attention."
+      q: "What is IBS-C?",
+      a: "IBS-C is irritable bowel syndrome with mostly constipation: a quarter or more of abnormal stools are hard or lumpy and less than a quarter are loose, often with straining and bloating.",
     },
     {
-      "q": "Is IBS-D or IBS-C worse?",
-      "a": "Neither is medically worse. IBS-D tends to disrupt daily life through urgency, while IBS-C causes more straining, bloating and discomfort. Severity depends on the person, and both respond well to treatment matched to the subtype."
+      q: "What is IBS-M?",
+      a: "IBS-M, or mixed IBS, means both hard stools and loose stools each make up a quarter or more of abnormal stools. Constipation and diarrhoea may alternate within days or weeks.",
     },
     {
-      "q": "Can your IBS type change over time?",
-      "a": "Yes. Many people move between subtypes, for example from IBS-C to IBS-M, over months or years. Medicines, diet changes, infections and stress can all shift the pattern, so your type should be reviewed if your symptoms change."
+      q: "What is IBS-U?",
+      a: "IBS-U means you meet the criteria for IBS but your stool pattern does not fit IBS-C, IBS-D or IBS-M.",
     },
     {
-      "q": "What triggers an IBS flare-up?",
-      "a": "Common triggers are high-FODMAP foods, large fatty or fried meals, caffeine and alcohol, stress, irregular meals or sleep, gut infections, antibiotics and, for many women, the days around a period. Triggers differ from person to person."
+      q: "What is the difference between IBS-C and IBS-D?",
+      a: "IBS-C is mainly hard stools and straining, IBS-D mainly loose stools and urgency. Both cause belly pain and bloating, but the food advice and medicines differ.",
     },
     {
-      "q": "What conditions are mistaken for IBS?",
-      "a": "Coeliac disease, lactose intolerance, inflammatory bowel disease, thyroid problems, gut infections such as Giardia and, in older adults, bowel cancer can all cause IBS-like symptoms. Doctors use a few targeted tests to rule these out."
+      q: "Can your IBS type change over time?",
+      a: "Yes. Many people move between types over months or years, so have your type reviewed if your pattern changes.",
     },
     {
-      "q": "Can IBS be cured permanently?",
-      "a": "IBS has no single one-time cure, but most people can bring their symptoms under control and live normally with the right plan. Identifying your subtype and triggers, and treating the gut–brain connection, makes long-term relief far more likely."
-    }
+      q: "Is IBS-D or IBS-C worse?",
+      a: "Neither is medically worse. IBS-D tends to disrupt daily life through urgency, IBS-C through straining and discomfort. Severity depends on the person.",
+    },
   ],
-  "bodyMarkdown": "### TL;DR: Key Takeaways About Types of IBS\n\n- **Four main types of IBS**: IBS-C (constipation), IBS-D (diarrhea), IBS-M (mixed) and IBS-U (unclassified).\n- **How your type is decided**: by the form of your stools on the days your bowels are abnormal, using the Bristol Stool Chart and the Rome IV criteria — not by how often you go.\n- **Symptoms every type shares**: belly pain linked to bowel movements, bloating, gas, mucus and a feeling of not emptying fully.\n- **Why your type matters**: [IBS medications](/blogs/medicine-for-ibs/), fibre and diet choices differ between IBS-C and IBS-D, and the wrong choice can make symptoms worse.\n- **Your type can change**: many people move between subtypes over months or years, so it is worth re-checking.\n- **See a doctor first** if you have blood in your stool, weight loss you can't explain, symptoms that started after 50, or a family history of bowel cancer or inflammatory bowel disease.\n\nAre you struggling with unpredictable digestive symptoms but unsure which **types of IBS** you might have? Not knowing whether your constipation needs different treatment from diarrhea can be extremely frustrating, especially after years of trying one remedy after another.\n\nThis guide explains the **different types of IBS**, what each one means for your daily life, and how knowing your subtype changes the treatment that will actually help.\n\n## Understanding the Foundation: What Are the Different Types of IBS?\n\n**Irritable bowel syndrome (IBS)** is a functional gut disorder — doctors now call it a disorder of gut–brain interaction. Tests and scans usually look normal, but the way the bowel moves and senses is disturbed. It affects about 1 in 10 people worldwide by older criteria and around 4% under the stricter Rome IV criteria, according to the [Rome Foundation Global Study](https://pubmed.ncbi.nlm.nih.gov/32294476/).\n\n**Types of IBS disease** are not one condition with one treatment. The [Rome IV criteria](https://pubmed.ncbi.nlm.nih.gov/27144627/) — the standard doctors use worldwide — sort IBS into subtypes based on stool consistency on the days symptoms are present.\n\nWhen patients ask, \"How many types of IBS are there?\" the answer is **four** main **subtypes**. Doctors also use a label based on cause, post-infectious IBS, for IBS that starts after a gut infection. Knowing your subtype is the foundation of a treatment plan that fits.\n\n## What Causes IBS? Several Overlapping Factors, Not One\n\nThere is no single cause of irritable bowel syndrome. In most people several of these act together:\n\n- **Gut–brain miscommunication**: the gut has its own network of nerves, the enteric nervous system, which talks to the brain constantly, partly through the chemical messenger serotonin. In IBS this signalling is disturbed, so normal digestion can be felt as pain.\n- **A more sensitive gut (visceral hypersensitivity)**: gas and stretching in the small and large intestine that most people would not notice cause discomfort.\n- **Changes in gut movement**: the muscles of the large intestine move stool too fast (diarrhea) or too slowly (constipation).\n- **Changes in gut bacteria**: the gut microbiota is often different in IBS, especially after infections or courses of antibiotics.\n- **A previous gut infection**: see post-infectious IBS below.\n- **Food sensitivities**: poorly absorbed carbohydrates (FODMAPs) and large fatty meals provoke symptoms in a sensitive gut.\n- **Stress and life history**: long-term stress, anxiety and difficult life events are linked with IBS, and IBS also tends to run in families.\n\nIBS often travels with other conditions linked to pain sensitivity, such as **fibromyalgia**, **chronic fatigue syndrome** and **chronic pelvic pain**, as well as indigestion. Telling your doctor about them helps them see the full picture. For more on causes, read [what is IBS](/blogs/what-is-ibs/).\n\n## IBS Symptoms Shared by Every Type\n\nWhatever your subtype, IBS is defined by **recurrent abdominal pain** on at least one day a week over the last three months, with symptoms that started at least six months ago. The pain is linked to at least two of these:\n\n- It is related to opening your bowels (often easing, sometimes worsening, afterwards)\n- It comes with a change in how often you go\n- It comes with a change in how your stool looks\n\nMost people also have some of the following:\n\n- **Bloating** and a swollen belly that is often worst by evening\n- **Gas** and loud stomach rumbling\n- **Mucus** in the stool\n- A feeling of [incomplete evacuation — motion but not satisfied](/incomplete-evacuation/)\n- **Urgency**, especially after meals\n- Symptoms outside the gut: tiredness, poor sleep, anxiety or low mood\n\nFor the complete list, including symptoms in women, see [IBS symptoms](/blogs/ibs-symptoms/).\n\nAn **IBS flare-up** usually feels like a few days of more pain, bloating and bowel changes than usual, often after a trigger such as a heavy meal, a stressful week or a disturbed routine.\n\n## The Four Primary Types of IBS and Symptoms\n\n### IBS-C: Constipation-Predominant IBS\n\n**IBS with constipation (IBS-C)** is diagnosed when **25% or more of bowel movements** are hard or lumpy (Bristol Stool Chart types 1–2) and **less than 25%** are loose or watery.\n\n**Clinical characteristics of IBS-C include:**\n\n- Fewer bowel movements than usual, often fewer than three a week\n- Straining and spending a long time on the toilet\n- A feeling that something is left behind after a motion\n- Abdominal bloating that builds through the day\n- Hard, pellet-like stools that need effort to pass\n\nMany of our patients with IBS-C have tried isabgol, triphala or over-the-counter laxatives for years before anyone identified their type. When laxatives keep \"working less\", that is a signal to get properly assessed.\n\n### IBS-D: Diarrhea-Predominant IBS\n\n**IBS with diarrhea (IBS-D)** shows the opposite pattern: at least **25%** of stools are **loose or watery** (types 6–7), while less than **25%** are **hard or lumpy**.\n\n**Defining features of IBS-D:**\n\n- A sudden, urgent need to find a toilet\n- Loose stools several times a day, often in the morning or soon after eating\n- Symptoms that worsen after meals (**postprandial urgency**)\n- Mucus in the stool\n- Worry about travel, long meetings or eating out\n\n**Clinical insight:** IBS-D patients often develop **anticipatory anxiety** around meals and outings. Stress then makes the gut more sensitive through the gut–brain axis, which feeds the cycle.\n\n### IBS-M: Mixed-Type IBS\n\n**IBS with mixed bowel habits (IBS-M)**, sometimes called **IBS-A (alternating)**, is diagnosed when **25% or more** of stools are hard or lumpy **and 25% or more** are loose or watery on abnormal days.\n\n**What makes IBS-M harder to manage:**\n\n- Constipation and diarrhea alternate, sometimes within the same week\n- Patterns are unpredictable, so planning meals and travel is difficult\n- Treating one end too hard can tip you into the other\n- It usually needs a flexible plan rather than a single medicine\n\n### IBS-U: Unclassified IBS\n\n**IBS-unclassified (IBS-U)** is used when someone meets the IBS criteria but their stool pattern does not fit the other subtypes: fewer than **25% hard stools** and fewer than **25% loose stools**. It is common early on, and many people later settle into one of the other types.\n\n### Special Categories: IBS After Infections and IBS After Diverticulitis\n\n**Post-Infectious IBS (PI-IBS)**\n\n**Post-infectious IBS** starts after a bout of infectious gastroenteritis — food poisoning or traveller's diarrhea. In a [systematic review of more than 21,000 people](https://pubmed.ncbi.nlm.nih.gov/28069350/), **more than 1 in 10** went on to develop IBS after infectious enteritis, about four times the usual risk. Bacterial infections such as **Campylobacter, Salmonella and Shigella** are common culprits. In India, where food- and water-borne gut infections are frequent, this is one of the most common stories we hear.\n\n**PI-IBS risk factors:**\n\n- Being female\n- A more severe initial illness\n- Antibiotic treatment during the infection\n- Anxiety or depression before the infection\n\n**Post-Diverticulitis IBS**\n\nSome people develop IBS-like pain and bowel changes after an episode of diverticulitis, even once the inflammation has settled. This is less well studied than post-infectious IBS, so the right tests matter before it is labelled IBS.\n\n## How Doctors Work Out Your IBS Type (Bristol Stool Chart and Rome IV)\n\nYour subtype comes from what your stools look like, recorded over a couple of weeks — ideally while you are **not** taking laxatives or anti-diarrhea medicines, which can mask the pattern.\n\n| Bristol type | What it looks like | Group |\n|---|---|---|\n| Type 1 | Separate hard lumps, like nuts | Hard / lumpy |\n| Type 2 | Sausage-shaped but lumpy | Hard / lumpy |\n| Type 3 | Sausage-shaped with cracks on the surface | Normal range |\n| Type 4 | Smooth, soft sausage or snake | Normal range |\n| Type 5 | Soft blobs with clear-cut edges | Normal range |\n| Type 6 | Fluffy, mushy pieces with ragged edges | Loose / watery |\n| Type 7 | Watery, no solid pieces | Loose / watery |\n\n| On days your bowels are abnormal… | Your IBS type |\n|---|---|\n| 25% or more are types 1–2, and under 25% are types 6–7 | IBS-C |\n| 25% or more are types 6–7, and under 25% are types 1–2 | IBS-D |\n| 25% or more are types 1–2 **and** 25% or more are types 6–7 | IBS-M |\n| You meet the IBS criteria but fit none of the above | IBS-U |\n\nA simple two-week stool diary — Bristol type, time of day, what you ate and how stressed you felt — gives your doctor far more to work with than memory alone.\n\n## What Sets Off an IBS Flare-Up\n\n- **Food**: high-FODMAP foods such as wheat, onion, garlic, rajma, chole and milk, large fatty or fried meals, caffeine and alcohol. See our guide to the [worst foods for IBS](/blogs/worst-foods-for-ibs/).\n- **Stress and the gut–brain axis**: the gut and brain signal each other constantly, and exams, deadlines or family stress make the gut more sensitive.\n- **Irregular meals and sleep**: skipping breakfast and then eating a heavy late dinner is a common pattern behind evening bloating.\n- **Gut infections and antibiotics**, which disturb the gut microbiota.\n- **Hormonal changes**: many women notice symptoms worsen around their periods.\n- **Some medicines**: iron tablets can constipate, and metformin or magnesium can loosen stools.\n\n## Conditions That Can Look Like IBS\n\nIBS should be diagnosed only after a doctor has taken a careful medical history, done a physical examination and considered conditions with similar symptoms. Depending on your symptoms and age, they may check for:\n\n- **Coeliac disease** — a blood test for coeliac antibodies, especially with diarrhea or mixed symptoms\n- **Lactose intolerance** — a trial without dairy, or a breath test\n- **Inflammatory bowel disease (Crohn's disease, ulcerative colitis)** — a stool test for faecal calprotectin, and colonoscopy if needed. Read [IBD vs IBS](/blogs/ibd-vs-ibs/) for how they differ\n- **Thyroid problems** — an underactive thyroid can cause constipation, an overactive one diarrhea\n- **Gut infections and parasites such as Giardia** — stool tests\n- **Bowel cancer** — colonoscopy if you are older or have red-flag symptoms\n\nThe [ACG clinical guideline for IBS](https://pubmed.ncbi.nlm.nih.gov/33315591/) recommends a positive diagnosis based on symptoms plus a limited set of these tests, rather than endless investigations.\n\n## Types of IBS Medications: Tailored Treatment Approaches\n\nUnderstanding **types of IBS medications** means matching how a medicine works to your subtype:\n\n![Types of IBS medications by subtype: treatment options for IBS-C, IBS-D and IBS-M](/figures/types-of-ibs/ibs-medications-by-type.webp)\n\n**IBS-C Targeted Therapies**\n\n- **Linaclotide**: increases fluid in the bowel and reduces pain sensitivity\n- **Lubiprostone**: activates chloride channels to soften stool and ease movement\n- **Plecanatide**: helps improve stool consistency\n- **Osmotic laxatives**: polyethylene glycol for gentle, predictable relief\n\n**IBS-D Management Options**\n\n- **Alosetron**: for severe IBS-D in women, under specialist care\n- **Eluxadoline**: reduces bowel contractions and urgency\n- **Rifaximin**: a gut-selective antibiotic used for IBS-D\n- **Antispasmodics**: such as dicyclomine for cramping\n\n**Gut–brain medicines (neuromodulators)**: low doses of tricyclic antidepressants such as amitriptyline are recommended in the [ACG guideline](https://pubmed.ncbi.nlm.nih.gov/33315591/) for ongoing IBS pain. At these doses they calm the gut's nerve signalling rather than treat depression; SSRIs are sometimes used too.\n\nNot all of these are sold in India; your doctor will suggest what is available and suitable for you.\n\n**IBS-M Combination Strategies**\n\nMixed-type IBS needs a **flexible plan** that can respond to whichever end you are at, without overcorrecting into the opposite pattern.\n\nAt IBS Clinic, Ayurvedic treatment is matched to type in the same way: the [herbal combinations we use for IBS-C, IBS-D and IBS-M](/products/) are different, and each is adjusted as your pattern changes.\n\n## When to See a Doctor About IBS Symptoms\n\nSee a doctor promptly, rather than self-treating, if you have any of these **red-flag symptoms**:\n\n- **Weight loss you can't explain**\n- **Blood in your stool or black, tarry stools**\n- **A family history of inflammatory bowel disease or bowel cancer**\n- **Symptoms that start after the age of 50**\n- **Anaemia, or symptoms that wake you at night**\n\n## Personalized Nutrition Strategies by IBS Type\n\n**[Low-FODMAP Diet](/blogs/ibs-diet-plan/)**\n\nA low-FODMAP diet helps across subtypes: about three in four people with IBS improve, according to [Monash University](https://www.monashfodmap.com/ibs-central/i-have-ibs/starting-the-low-fodmap-diet/), which developed it. It works best as a short elimination followed by careful reintroduction, ideally with guidance, so you don't cut out more foods than you need to.\n\n**Fibre by Type**\n\n**Soluble fibre** such as psyllium (isabgol) is recommended for IBS in the [ACG guideline](https://pubmed.ncbi.nlm.nih.gov/33315591/) and helps most subtypes when increased slowly with enough water. **Insoluble fibre** such as wheat bran tends to worsen bloating and pain, especially in IBS-D.\n\n- **IBS-C**: build up soluble fibre slowly and drink enough water\n- **IBS-D**: eat smaller meals, and limit caffeine, fried food and very spicy food\n- **IBS-M**: keep meals regular and change one thing at a time\n\n## Advanced Treatment Considerations\n\n**Gut-Directed Psychological Therapies**\n\nBecause IBS is a disorder of gut–brain interaction, therapies such as **cognitive behavioural therapy (CBT)**, relaxation techniques and **gut-directed hypnotherapy** are recommended in the [ACG guideline](https://pubmed.ncbi.nlm.nih.gov/33315591/) for people whose symptoms persist. They help across all IBS types.\n\n**Probiotics**\n\nEvidence for probiotics is still mixed. The ACG guideline does not recommend them for overall IBS symptoms, although some people find a particular product helpful. Ask your doctor before spending on them.\n\n## Constipation with Gastrocolic Reflex Dysfunction (GCR-D)\n\nConstipation is a common digestive complaint, but in some patients, the underlying issue is not just slow stool movement — it lies in a disordered **gastrocolic reflex**.\n\nThe **gastrocolic reflex** is the body's natural signal that prompts the bowels to contract and empty after eating. In healthy individuals, this reflex ensures timely and complete evacuation. However, in **Gastrocolic Reflex Dysfunction (GCR-D)**, this signaling becomes weak, delayed, or paradoxical.\n\n### How GCR-D–related Constipation Differs from Simple Constipation\n\n- **Simple / Habitual Constipation**\n    - Managed with laxatives, fiber, water intake, or fruits\n    - Works because stool softens and bulk + hydration help movement\n- **GCR-D Constipation**\n    - The bowel does not respond properly to the gastrocolic reflex\n    - Laxatives, fiber, and water often **backfire** — worsening bloating, gas, and discomfort\n    - Patients feel incomplete evacuation, heaviness, or the need to strain despite lifestyle efforts\n\n### Common Symptoms of Constipation with GCR-D\n\n- Persistent constipation unrelieved by laxatives or high-fiber diets\n- Bloating and excessive gas after meals\n- Abdominal discomfort or cramps, especially post-meal\n- Straining with incomplete evacuation\n- Anxiety around eating due to post-meal discomfort\n\n### When to Schedule Your Consultation\n\nConsider a specialist evaluation if you experience:\n\n- **Symptoms that interfere with work, travel or social life**\n- **No lasting response to two or more over-the-counter treatments**\n- **A change in your usual pattern, or symptoms getting worse**\n- **Anxiety about eating, or skipping meals to avoid symptoms**\n\nUnderstanding your specific **types of IBS** removes guesswork from treatment. If you are not sure which type you have, or what you have tried has stopped working, [book a free IBS evaluation](/book-an-appointment/) and our doctors will build a plan around your subtype, history and diet.",
-  "heroImage": {
-    "src": "/figures/types-of-ibs/types-of-ibs-c-d-m-u.webp",
-    "alt": "Types of IBS compared: IBS-C (constipation), IBS-D (diarrhoea), IBS-M (mixed) and IBS-U (unclassified)",
-    "width": 1200,
-    "height": 800
-  }
+  bodyMarkdown: `## How many types of IBS are there?
+
+**There are four types of irritable bowel syndrome (IBS): IBS-C, IBS-D, IBS-M and IBS-U.** Your type is decided by what your stool looks like on the days your bowels are abnormal.
+
+| Type | Also called | Main pattern | Typical complaint |
+|---|---|---|---|
+| **IBS-C** | IBS with constipation | Hard, lumpy stools | Straining, bloating, feeling not empty |
+| **IBS-D** | IBS with diarrhoea | Loose, watery stools | Urgency, often after meals |
+| **IBS-M** | Mixed IBS | Both hard and loose | Swinging between the two |
+| **IBS-U** | Unclassified IBS | Neither pattern clearly | Pain and bloating |
+
+All four share one thing: **belly pain linked to passing stool**. Constipation or diarrhoea without that pain is usually a different diagnosis.
+
+## IBS-C: IBS with constipation
+
+**IBS-C means 25% or more of abnormal stools are hard or lumpy (Bristol types 1–2), and less than 25% are loose (types 6–7).**
+
+Common signs:
+
+- Fewer bowel movements than usual
+- Straining and long sittings on the toilet
+- A feeling that something is left behind
+- Bloating that builds through the day
+- Hard, pellet-like stools
+
+Many people with IBS-C have used isabgol, triphala or laxatives for years before anyone named their type. When laxatives keep "working less", get assessed. Read the full guide to [IBS with constipation](/blogs/ibs-constipation/).
+
+## IBS-D: IBS with diarrhoea
+
+**IBS-D means 25% or more of abnormal stools are loose or watery, and less than 25% are hard.**
+
+Common signs:
+
+- A sudden, urgent need to find a toilet
+- Loose stools several times a day, often in the morning or soon after eating
+- Mucus in the stool
+- Worry about travel, meetings or eating out
+
+That worry matters. Stress can make the gut more sensitive through the gut–brain link, which feeds the cycle. Read the full guide to [IBS with diarrhoea](/blogs/ibs-diarrhea/).
+
+## IBS-M: mixed IBS
+
+**IBS-M means 25% or more of abnormal stools are hard and 25% or more are loose.** It is sometimes called IBS-A, for alternating.
+
+- Constipation and diarrhoea may swap within the same week
+- Meals and travel are harder to plan
+- Treating one side too strongly can tip you into the other
+
+So a mixed pattern usually needs a flexible plan, not one fixed medicine.
+
+## IBS-U: unclassified IBS
+
+**IBS-U is used when you meet the IBS criteria but your stools do not fit C, D or M**, with fewer than 25% hard and fewer than 25% loose. It can be an early stage, and the pattern may become clearer later.
+
+## IBS-C vs IBS-D vs IBS-M: what changes in treatment
+
+| | IBS-C | IBS-D | IBS-M |
+|---|---|---|---|
+| Fibre | Build up soluble fibre slowly | Soluble fibre with care; limit bran | Small, steady amounts |
+| Food focus | Fluids and regular meals | Smaller meals; less caffeine and fried food | Change one thing at a time |
+| Medicines a doctor may use | Linaclotide, lubiprostone, plecanatide, polyethylene glycol | Loperamide, rifaximin, eluxadoline, alosetron | Matched to the current phase |
+| Pain and cramps | Antispasmodics, peppermint oil | Antispasmodics, peppermint oil | Antispasmodics, peppermint oil |
+
+![Types of IBS medications by subtype: treatment options for IBS-C, IBS-D and IBS-M](/figures/types-of-ibs/ibs-medications-by-type.webp)
+
+Not all of these are sold in India, and several are prescription only. Do not choose from a table. For ongoing pain, the [ACG guideline](https://pubmed.ncbi.nlm.nih.gov/33315591/) also supports low-dose tricyclic medicines that calm gut nerve signals. See [medicine for IBS](/blogs/medicine-for-ibs/).
+
+## How to find your IBS type: the Bristol stool chart
+
+Record your stool for about two weeks, ideally while not taking laxatives or anti-diarrhoea medicines, which hide the pattern.
+
+| Bristol type | What it looks like | Group |
+|---|---|---|
+| 1 | Separate hard lumps, like nuts | Hard |
+| 2 | Sausage-shaped but lumpy | Hard |
+| 3 | Sausage-shaped with surface cracks | Normal range |
+| 4 | Smooth, soft sausage | Normal range |
+| 5 | Soft blobs with clear edges | Normal range |
+| 6 | Mushy pieces with ragged edges | Loose |
+| 7 | Watery, no solid pieces | Loose |
+
+| On abnormal days | Your type |
+|---|---|
+| 25% or more types 1–2, under 25% types 6–7 | IBS-C |
+| 25% or more types 6–7, under 25% types 1–2 | IBS-D |
+| 25% or more of each | IBS-M |
+| Neither reaches 25% | IBS-U |
+
+These rules come from the [Rome IV criteria](https://pubmed.ncbi.nlm.nih.gov/27144627/), which also require pain on at least one day a week over the last three months, with symptoms starting at least six months ago.
+
+## Food by IBS type
+
+Doctors now describe IBS as a disorder of gut–brain interaction, and food affects each pattern differently. A [low-FODMAP diet](/blogs/ibs-diet-plan/), done in stages with a dietitian, can help across types: about three in four people with IBS improve, according to [Monash University](https://www.monashfodmap.com/ibs-central/i-have-ibs/starting-the-low-fodmap-diet/).
+
+| Type | Often helps | Often worsens |
+|---|---|---|
+| IBS-C | Soluble fibre, oats, cooked vegetables, fluids | Skipped meals, very low fibre, bran in excess |
+| IBS-D | Smaller meals, rice, well-cooked vegetables | Caffeine, alcohol, fried food, sugar-free sweets |
+| IBS-M | A steady routine, gradual changes | Swinging between very high and very low fibre |
+
+Gut bacteria ferment some carbohydrates into gas, so tolerance varies from person to person. Keep a diary before removing foods. See [worst foods for IBS](/blogs/worst-foods-for-ibs/).
+
+## How a gastroenterologist confirms your type
+
+The diagnosis of IBS comes first, then the type. A doctor checks your history, examines you, orders limited blood or stool tests to rule out other gastrointestinal disease, and then reads your stool diary. If you are already on laxatives or anti-diarrhoea medicines, say so, because they change the pattern.
+
+## Post-infectious IBS: a type by cause
+
+Some IBS starts after food poisoning or traveller's diarrhoea. In a [review of more than 21,000 people](https://pubmed.ncbi.nlm.nih.gov/28069350/), more than 1 in 10 developed IBS after a gut infection, about four times the usual risk. It still falls into one of the four stool types. Being female, a severe initial illness, antibiotics during the infection and earlier anxiety or depression raise the risk.
+
+## Symptoms every type shares
+
+- Belly pain linked to bowel movements
+- Bloating and gas
+- Mucus in the stool
+- A feeling of [incomplete evacuation](/incomplete-evacuation/)
+- Tiredness, poor sleep, anxiety or low mood
+
+For the full list see [IBS symptoms](/blogs/ibs-symptoms/) and [IBS symptoms in women](/blogs/ibs-symptoms-in-women/).
+
+## How common is IBS?
+
+About 1 in 10 people worldwide by older criteria, and around 4% under the stricter Rome IV criteria, according to the [Rome Foundation Global Study](https://pubmed.ncbi.nlm.nih.gov/32294476/).
+
+## Conditions that can look like any IBS type
+
+- **Coeliac disease**, especially with diarrhoea or mixed symptoms
+- **Lactose intolerance**
+- **Inflammatory bowel disease** (see [IBD vs IBS](/blogs/ibd-vs-ibs/))
+- **Thyroid problems**: underactive can constipate, overactive can loosen stools
+- **Gut infections** such as Giardia
+- **Bowel cancer**, mainly in older people or with warning signs
+
+See [how IBS is diagnosed](/blogs/ibs-test-and-diagnosis/) for the tests involved.
+
+## Constipation with gastrocolic reflex problems
+
+Eating normally signals the bowel to move. In some people with constipation this signal seems weak or delayed, and more fibre or laxatives only add bloating. This is a pattern we look for in our clinic rather than a separate Rome IV type. Read about [gastrocolic reflex dysfunction](/gastrocolic-reflex-dysfunction/).
+
+## When to see a doctor
+
+See a doctor promptly, whatever your type, if you have:
+
+- Blood in your stool, or black stools
+- Weight loss you cannot explain
+- Anaemia, or symptoms that wake you at night
+- Symptoms that started after age 50
+- A family history of bowel cancer or inflammatory bowel disease
+
+If you are not sure which type you have, or your current plan has stopped working, [book a free IBS evaluation](/book-an-appointment/). At IBS Clinic the Ayurvedic plan is matched to your type, and adjusted as the pattern changes.`,
+  heroImage: {
+    src: "/figures/types-of-ibs/types-of-ibs-c-d-m-u.webp",
+    alt: "Types of IBS compared: IBS-C (constipation), IBS-D (diarrhoea), IBS-M (mixed) and IBS-U (unclassified)",
+    width: 1200,
+    height: 800,
+  },
 };

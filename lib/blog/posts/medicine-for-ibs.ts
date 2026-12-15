@@ -6,14 +6,14 @@ export const post: BlogPost = {
     "Medicine for IBS in India: Why Medicines Alone May Not Be Enough to Manage Your Symptoms",
   metaTitle: "Medicine for IBS in India: Allopathic & Ayurvedic Options",
   metaDescription:
-    "Medicine for IBS in India by type (IBS-C, IBS-D, IBS-M): allopathic, Ayurvedic and herbal options, and why diet, lifestyle and a proper assessment matter too.",
+    "Allopathic medicine for IBS in India by type: loperamide, rifaximin, linaclotide, antispasmodics. Plus Ayurvedic options and when medicine is not enough.",
   excerpt:
     "Allopathic, Ayurvedic and herbal medicine for IBS-C, IBS-D and IBS-M, and why diet, lifestyle and the right assessment matter as much as the pill.",
   authorSlug: "dr-nishikant-dwivedi",
   reviewerSlug: "kamal",
   category: "Treatment",
   datePublished: "2025-11-10",
-  dateModified: "2026-11-10",
+  dateModified: "2026-12-14",
   faq: [
     {
       q: "What is the best medicine for IBS?",
@@ -52,7 +52,18 @@ export const post: BlogPost = {
       a: "Yes. The gut and brain communicate continuously. Stress can influence digestive sensitivity, abdominal discomfort and bowel activity.",
     },
   ],
-  bodyMarkdown: `If you have been suffering from Irritable Bowel Syndrome (IBS), chances are that you have tried different medicines for constipation, loose motions, gas, bloating and abdominal discomfort. Sometimes one medicine helps, but another symptom continues. You may experience temporary improvement, only to find your digestive problems returning after some time.
+  bodyMarkdown: `**Medicine for IBS depends on your main symptom.** These are allopathic options a doctor may consider:
+
+| Main symptom | Allopathic options a doctor may consider |
+|---|---|
+| Constipation (IBS-C) | Soluble fibre, selected laxatives, linaclotide or lubiprostone |
+| Loose motions (IBS-D) | Loperamide, rifaximin for selected patients |
+| Cramps and pain | Mebeverine, dicyclomine or hyoscine butylbromide; enteric-coated peppermint oil |
+| Gas | Simethicone for some people |
+
+There is no single best IBS medicine, and several of these need a prescription. **IBS की दवा** डॉक्टर की सलाह से ही लें।
+
+If you have been suffering from Irritable Bowel Syndrome (IBS), chances are that you have tried different medicines for constipation, loose motions, gas, bloating and abdominal discomfort. Sometimes one medicine helps, but another symptom continues. You may experience temporary improvement, only to find your digestive problems returning after some time.
 
 This often leads to an endless search for a better medicine, or the one pill that will permanently solve the problem. But is medication alone enough to manage IBS? The answer is no. IBS management requires more than medicines. Diet, lifestyle, meal timings, sleep, stress management and timely professional guidance are equally important.
 
