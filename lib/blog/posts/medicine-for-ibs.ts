@@ -10,7 +10,6 @@ export const post: BlogPost = {
   excerpt:
     "Allopathic, Ayurvedic and herbal medicine for IBS-C, IBS-D and IBS-M, and why diet, lifestyle and the right assessment matter as much as the pill.",
   authorSlug: "dr-nishikant-dwivedi",
-  reviewerSlug: "kamal",
   category: "Treatment",
   datePublished: "2025-11-10",
   dateModified: "2026-12-14",

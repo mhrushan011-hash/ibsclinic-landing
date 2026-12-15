@@ -10,7 +10,6 @@ export const post: BlogPost = {
   excerpt:
     "Indian home remedies for IBS, plus diet and lifestyle habits that may help manage gas, bloating, constipation and loose motions.",
   authorSlug: "dr-nishikant-dwivedi",
-  reviewerSlug: "kamal",
   category: "Home Remedies",
   datePublished: "2025-10-12",
   dateModified: "2026-12-14",
