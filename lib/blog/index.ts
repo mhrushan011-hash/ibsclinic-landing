@@ -30,6 +30,14 @@ import { post as post_dangerous } from "./posts/is-ibs-dangerous";
 import { post as post_pain_location } from "./posts/ibs-pain-location";
 import { post as post_pelvic_floor } from "./posts/pelvic-floor-dysfunction-symptoms";
 import { post as post_triphala } from "./posts/triphala-for-ibs";
+import { post as post_warm_water_ghee } from "./posts/warm-water-and-ghee-for-constipation";
+import { post as post_ibs_me_kya_khana } from "./posts/ibs-me-kya-khana-chahiye";
+import { post as post_constipation_on_diet } from "./posts/constipation-on-diet";
+import { post as post_ibs_flare_up } from "./posts/ibs-flare-up";
+import { post as post_milk_tea_coffee } from "./posts/milk-tea-coffee-and-ibs";
+import { post as post_thyroid_diabetes } from "./posts/thyroid-diabetes-constipation";
+import { post as post_ibs_weight_loss } from "./posts/ibs-and-weight-loss";
+import { post as post_constipation_elderly } from "./posts/constipation-in-elderly";
 
 export type { BlogPost, BlogFaq, BlogImage } from "./types";
 
@@ -65,6 +73,14 @@ const ALL_POSTS: ReadonlyArray<BlogPost> = [
   post_pain_location,
   post_pelvic_floor,
   post_triphala,
+  post_warm_water_ghee,
+  post_ibs_me_kya_khana,
+  post_constipation_on_diet,
+  post_ibs_flare_up,
+  post_milk_tea_coffee,
+  post_thyroid_diabetes,
+  post_ibs_weight_loss,
+  post_constipation_elderly,
 ];
 
 export const BLOG_POSTS: Readonly<Record<string, BlogPost>> = Object.fromEntries(
