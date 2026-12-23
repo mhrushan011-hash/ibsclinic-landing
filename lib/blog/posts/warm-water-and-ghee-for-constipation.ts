@@ -14,6 +14,13 @@ export const post: BlogPost = {
   authorSlug: "dr-nishikant-dwivedi",
   category: "Home Remedies",
   datePublished: "2026-12-15",
+  dateModified: "2026-12-23",
+  heroImage: {
+    src: "/figures/warm-water-and-ghee-for-constipation/warm-water-and-ghee-for-constipation.webp",
+    alt: "Glass of warm water, a small bowl of ghee and a bowl of oats on a kitchen counter",
+    width: 1200,
+    height: 800,
+  },
   faq: [
     {
       q: "Does warm water help constipation?",

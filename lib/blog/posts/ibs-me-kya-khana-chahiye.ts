@@ -15,6 +15,13 @@ export const post: BlogPost = {
   authorSlug: "dr-nishikant-dwivedi",
   category: "Diet",
   datePublished: "2026-12-15",
+  dateModified: "2026-12-23",
+  heroImage: {
+    src: "/figures/ibs-me-kya-khana-chahiye/ibs-me-kya-khana-chahiye.webp",
+    alt: "दाल, गाजर, रोटी, ओट्स और पानी के साथ खाने की डायरी",
+    width: 1200,
+    height: 800,
+  },
   faq: [
     {
       q: "IBS में क्या खाना चाहिए?",

@@ -15,6 +15,13 @@ export const post: BlogPost = {
   authorSlug: "dr-nishikant-dwivedi",
   category: "Symptoms",
   datePublished: "2026-12-15",
+  dateModified: "2026-12-23",
+  heroImage: {
+    src: "/figures/ibs-and-weight-loss/ibs-and-weight-loss.webp",
+    alt: "Person and dietitian reviewing a food diary together",
+    width: 1200,
+    height: 800,
+  },
   faq: [
     {
       q: "Does IBS cause weight loss?",

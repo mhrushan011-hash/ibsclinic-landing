@@ -15,6 +15,13 @@ export const post: BlogPost = {
   authorSlug: "dr-nishikant-dwivedi",
   category: "Symptoms",
   datePublished: "2026-12-15",
+  dateModified: "2026-12-23",
+  heroImage: {
+    src: "/figures/constipation-in-elderly/constipation-in-elderly.webp",
+    alt: "Daughter giving her father a glass of water, with fruit and a walking stick nearby",
+    width: 1200,
+    height: 800,
+  },
   faq: [
     {
       q: "Why is constipation common in older people?",

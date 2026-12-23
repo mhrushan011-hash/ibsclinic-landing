@@ -15,6 +15,13 @@ export const post: BlogPost = {
   authorSlug: "dr-nishikant-dwivedi",
   category: "IBS Basics",
   datePublished: "2026-12-15",
+  dateModified: "2026-12-23",
+  heroImage: {
+    src: "/figures/thyroid-diabetes-constipation/thyroid-diabetes-constipation.webp",
+    alt: "Doctor listening to a patient describe ongoing constipation",
+    width: 1200,
+    height: 800,
+  },
   faq: [
     {
       q: "Can hypothyroidism cause constipation?",

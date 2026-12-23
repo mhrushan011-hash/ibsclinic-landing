@@ -14,6 +14,13 @@ export const post: BlogPost = {
   authorSlug: "dr-nishikant-dwivedi",
   category: "Symptoms",
   datePublished: "2026-12-15",
+  dateModified: "2026-12-23",
+  heroImage: {
+    src: "/figures/ibs-flare-up/ibs-flare-up.webp",
+    alt: "Person resting calmly on a sofa with water and herbal tea during an IBS flare-up",
+    width: 1200,
+    height: 800,
+  },
   faq: [
     {
       q: "What helps an IBS flare-up fastest?",

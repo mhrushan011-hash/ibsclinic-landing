@@ -15,6 +15,13 @@ export const post: BlogPost = {
   authorSlug: "dr-nishikant-dwivedi",
   category: "Diet",
   datePublished: "2026-12-15",
+  dateModified: "2026-12-23",
+  heroImage: {
+    src: "/figures/milk-tea-coffee-and-ibs/milk-tea-coffee-and-ibs.webp",
+    alt: "Milk, chai, coffee, oats and curd on a tray beside a food diary",
+    width: 1200,
+    height: 800,
+  },
   faq: [
     {
       q: "Is milk bad for IBS?",

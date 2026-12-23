@@ -14,6 +14,13 @@ export const post: BlogPost = {
   authorSlug: "dr-nishikant-dwivedi",
   category: "Diet",
   datePublished: "2026-12-15",
+  dateModified: "2026-12-23",
+  heroImage: {
+    src: "/figures/constipation-on-diet/constipation-on-diet.webp",
+    alt: "Balanced meal with vegetables, dal, fruit and a glass of water",
+    width: 1200,
+    height: 800,
+  },
   faq: [
     {
       q: "Why am I constipated on a diet?",
