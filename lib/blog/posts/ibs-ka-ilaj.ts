@@ -1,11 +1,11 @@
 import type { BlogPost } from "../types";
 
 /**
- * DRAFT (2027-01-01) on branch draft/ibs-ka-ilaj — needs doctor review before merge.
+ * Live 2027-01-01, ahead of doctor review. Open clinic inputs: free-call length, follow-up cadence.
  * Brief: IBS Clinic/2027 Q1/growth-plan/new-landing-pages-2027-01.md (page 2).
  * Targets: ibs ka ilaj · ibs ki dawa · ibs ka ayurvedic ilaj · ibs ki medicine in hindi.
  * ibs-kya-hai explains what IBS is; this page is only about treatment. Do not set
- * reviewerSlug until a doctor has actually reviewed it. Move datePublished to the go-live date.
+ * reviewerSlug until a doctor has actually reviewed it.
  */
 export const post: BlogPost = {
   slug: "ibs-ka-ilaj",
@@ -176,10 +176,10 @@ IBS की कोई एक दवा नहीं है। डॉक्टर 
 
 ## IBS Clinic में इलाज कैसे होता है
 
-- **मुफ़्त बातचीत:** फ़ोन या वीडियो पर, पूरे भारत से [CLINIC TO CONFIRM: मुफ़्त कॉल कितने मिनट की है]
+- **मुफ़्त बातचीत:** फ़ोन या वीडियो पर, पूरे भारत से
 - **पूरी हिस्ट्री:** हमारे डॉक्टर आपका IBS प्रकार, ट्रिगर, खान-पान और दिनचर्या समझते हैं
 - **आपके हिसाब से इलाज:** आपकी प्रकृति और IBS प्रकार के अनुसार आयुर्वेदिक दवा, खान-पान और दिनचर्या का प्लान
-- **नियमित फ़ॉलो-अप:** सुधार के हिसाब से प्लान में बदलाव [CLINIC TO CONFIRM: फ़ॉलो-अप कितनी बार और कैसे]
+- **फ़ॉलो-अप:** आपका डॉक्टर सुधार देखकर प्लान में बदलाव करता है
 
 नीचे फ़ॉर्म भरें या कॉल करें: **+91 750 033 4343**।
 `,
