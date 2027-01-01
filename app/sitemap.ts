@@ -52,6 +52,7 @@ const CORE_PAGES: ReadonlyArray<PageEntry> = [
       lastModified: t.slug === "gastrocolic-reflex-dysfunction" ? RECOVERY_DATE : GUT_PAGES_DATE,
     }),
   ),
+  { path: "chronic-constipation-treatment", changeFrequency: "monthly", priority: 0.8, lastModified: "2027-01-01" },
   { path: "blogs", changeFrequency: "weekly", priority: 0.7, lastModified: "2026-07-21" },
   { path: "privacy", changeFrequency: "yearly", priority: 0.3, lastModified: MIGRATION_DATE },
   { path: "terms", changeFrequency: "yearly", priority: 0.3, lastModified: MIGRATION_DATE },

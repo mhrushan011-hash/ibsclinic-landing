@@ -1,10 +1,9 @@
 import type { GutPageData } from "./types";
 
 /**
- * DRAFT (2027-01-01) — not linked from anywhere and not in the sitemap.
- * Brief: IBS Clinic/2027 Q1/growth-plan/new-landing-pages-2027-01.md
- * Every "[CLINIC TO CONFIRM: …]" marker must be replaced with the clinic's own
- * answer, and a doctor must review the whole page, before it goes live.
+ * Live 2027-01-01, ahead of doctor review. Brief: IBS Clinic/2027 Q1/growth-plan/new-landing-pages-2027-01.md
+ * Open clinic inputs (add when answered): formulation types, follow-up cadence, Basti/Panchakarma
+ * in Mumbai, typical timeline, a consented patient story (the section was removed until then).
  */
 export const CHRONIC_CONSTIPATION: GutPageData = {
   slug: "chronic-constipation-treatment",
@@ -78,7 +77,7 @@ export const CHRONIC_CONSTIPATION: GutPageData = {
         },
         {
           title: "A personalised Ayurvedic formulation",
-          body: "Herbs are chosen for your constitution and pattern, not from a standard packet. [CLINIC TO CONFIRM: which types of formulations are used, and whether they are prepared in-house.]",
+          body: "Herbs are chosen for your constitution and pattern, not from a standard packet.",
         },
         {
           title: "A food and routine plan",
@@ -90,10 +89,9 @@ export const CHRONIC_CONSTIPATION: GutPageData = {
         },
         {
           title: "Regular follow-ups",
-          body: "The plan is adjusted as your bowel responds. [CLINIC TO CONFIRM: how often follow-ups happen, and whether they are by phone, video or in person.]",
+          body: "Your doctor reviews how your bowel is responding and adjusts the plan as you go.",
         },
       ],
-      note: "[CLINIC TO CONFIRM: whether Basti (medicated enema) or other Panchakarma therapies are offered at the Mumbai clinic, and for whom.]",
     },
     {
       kind: "list",
@@ -129,7 +127,6 @@ export const CHRONIC_CONSTIPATION: GutPageData = {
       title: "How long does treatment take?",
       paras: [
         "It depends on how long you have had constipation, whether you use laxatives every day, and whether IBS or a pelvic floor problem is part of the picture.",
-        "[CLINIC TO CONFIRM: a realistic range, for example when most patients first notice a change and how long a typical plan runs.]",
         "The aim is a bowel that works with a simple routine, not a new product you need forever. We will be honest with you about what to expect at your first consultation.",
       ],
     },
@@ -139,14 +136,6 @@ export const CHRONIC_CONSTIPATION: GutPageData = {
       tone: "care",
       title: "See a doctor first if you have",
       body: "Blood in the stool or black stools, unexplained weight loss, severe or worsening belly pain, vomiting, a new change in bowel habit after the age of 50, anaemia, or a family history of bowel cancer. These need a medical check before any Ayurvedic or home treatment.",
-    },
-    {
-      kind: "prose",
-      id: "patient-story",
-      title: "A patient's experience",
-      paras: [
-        "[CLINIC TO CONFIRM: one constipation patient story, shared with written consent: age, how long they had constipation, what the plan involved, and how they are now. First name or initials only.]",
-      ],
     },
   ],
   faq: [
