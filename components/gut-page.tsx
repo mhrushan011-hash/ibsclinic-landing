@@ -51,11 +51,13 @@ function Tick() {
 
 function BlockSection({ block, tone }: { block: Block; tone: string }) {
   switch (block.kind) {
-    case "prose":
+    case "prose": {
+      // An image slot shows only once it has a real file; empty slots are skipped.
+      const image = block.image?.src ? block.image : undefined;
       return (
         <section id={block.id} className={tone}>
-          <div className={`container-page py-14 md:py-20 ${block.image ? "grid items-center gap-10 lg:grid-cols-12" : ""}`}>
-            <div className={block.image ? "lg:col-span-7" : "max-w-prose"}>
+          <div className={`container-page py-14 md:py-20 ${image ? "grid items-center gap-10 lg:grid-cols-12" : ""}`}>
+            <div className={image ? "lg:col-span-7" : "max-w-prose"}>
               <h2 className="font-heading text-h2 text-charcoal">{block.title}</h2>
               <div className="mt-5 max-w-prose space-y-4 text-charcoal-soft">
                 {block.paras.map((p) => (
@@ -65,14 +67,15 @@ function BlockSection({ block, tone }: { block: Block; tone: string }) {
                 ))}
               </div>
             </div>
-            {block.image && (
+            {image && (
               <div className="lg:col-span-5">
-                <ImageSlot slot={block.image} />
+                <ImageSlot slot={image} />
               </div>
             )}
           </div>
         </section>
       );
+    }
     case "steps":
       return (
         <section id={block.id} className="bg-green-tint">
@@ -186,8 +189,10 @@ export function GutPage({ page }: { page: GutPageData }) {
         <JsonLd data={schema} />
 
         <section className="bg-green-tint">
-          <div className="container-page grid items-center gap-10 py-12 md:py-16 lg:grid-cols-12">
-            <div className="lg:col-span-7">
+          <div
+            className={`container-page py-12 md:py-16 ${page.hero.src ? "grid items-center gap-10 lg:grid-cols-12" : ""}`}
+          >
+            <div className={page.hero.src ? "lg:col-span-7" : "max-w-3xl"}>
               <p className="text-sm font-medium uppercase tracking-wide text-charcoal-soft">{page.kicker}</p>
               <h1 className="mt-3 font-heading text-h1 text-charcoal">{page.h1}</h1>
               <p className="mt-5 max-w-prose text-lead text-charcoal-soft">{page.lead}</p>
@@ -205,9 +210,11 @@ export function GutPage({ page }: { page: GutPageData }) {
                 </a>
               </div>
             </div>
-            <div className="lg:col-span-5">
-              <ImageSlot slot={page.hero} priority />
-            </div>
+            {page.hero.src && (
+              <div className="lg:col-span-5">
+                <ImageSlot slot={page.hero} priority />
+              </div>
+            )}
           </div>
         </section>
 
