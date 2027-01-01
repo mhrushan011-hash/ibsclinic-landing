@@ -4,7 +4,7 @@ export const post: BlogPost = {
   slug: "pet-mein-gas-ka-ilaj",
   lang: "hi",
   title: "पेट में गैस का इलाज: कारण, आसान उपाय और परहेज (Pet Mein Gas ka Ilaj)",
-  metaTitle: "पेट में गैस का इलाज और घरेलू उपाय (Pet Mein Gas ka Ilaj)",
+  metaTitle: "पेट में गैस क्यों बनती है? कारण और इलाज (Pet Mein Gas ka Ilaj)",
   metaDescription:
     "पेट में गैस क्यों बनती है, किन चीज़ों से बढ़ती है, गैस कम करने के आसान उपाय और कब डॉक्टर को दिखाना ज़रूरी है, सरल हिंदी में।",
   excerpt: "गैस क्यों बनती है, क्या खाएँ, क्या न खाएँ और कब डॉक्टर के पास जाएँ।",
