@@ -8,10 +8,7 @@ import { leadSchema, callTimeLabels, type LeadInput } from "@/lib/schema";
 import { cn } from "@/lib/utils";
 import { pushEvent } from "@/lib/analytics";
 import { getAttribution } from "@/lib/attribution";
-import {
-  FORMSUBMIT_AJAX_ENDPOINT,
-  LEAD_SHEET_WEBHOOK_URL,
-} from "@/lib/forms-config";
+import { submitLead } from "@/lib/lead-submit";
 
 const CALL_TIMES: ReadonlyArray<{ value: LeadInput["callTime"]; label: string }> = [
   { value: "today", label: "Today" },
@@ -75,39 +72,15 @@ export function LeadForm({
       _honey: data.website_url ?? "",
     };
 
-    try {
-      // Sheet sink — fire-and-forget; a slow or failing Sheet must never block
-      // the lead. no-cors means we can't read the reply, but the row still lands.
-      if (LEAD_SHEET_WEBHOOK_URL) {
-        fetch(LEAD_SHEET_WEBHOOK_URL, {
-          method: "POST",
-          mode: "no-cors",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload),
-        }).catch(() => {});
-      }
-
-      // Email sink — formsubmit.co AJAX. This is the load-bearing path.
-      const res = await fetch(FORMSUBMIT_AJAX_ENDPOINT, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify(payload),
-      });
-      if (!res.ok) {
-        setSubmitError(
-          "Couldn't send right now. Please call +91 750 033 4343.",
-        );
-        return;
-      }
-      pushEvent({ event: "lead_form_submit", form_variant: variant });
-      onSuccess?.();
-      router.push("/thanks");
-    } catch {
+    // Sheet is the load-bearing sink; email is best-effort (see lib/lead-submit).
+    const saved = await submitLead({ sheetBody: payload, emailBody: payload });
+    if (!saved) {
       setSubmitError("Network issue. Please call +91 750 033 4343.");
+      return;
     }
+    pushEvent({ event: "lead_form_submit", form_variant: variant });
+    onSuccess?.();
+    router.push("/thanks");
   };
 
   return (

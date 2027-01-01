@@ -13,10 +13,7 @@ import {
 } from "@/lib/patient-schema";
 import { pushEvent } from "@/lib/analytics";
 import { getAttribution } from "@/lib/attribution";
-import {
-  FORMSUBMIT_AJAX_ENDPOINT,
-  LEAD_SHEET_WEBHOOK_URL,
-} from "@/lib/forms-config";
+import { submitLead } from "@/lib/lead-submit";
 
 export interface PatientIntakeFormProps {
   defaultCity?: string;
@@ -54,25 +51,18 @@ export function PatientIntakeForm({
       return;
     }
 
-    // Fire-and-forget: save common fields to the Sheet (same tab as short form).
-    if (LEAD_SHEET_WEBHOOK_URL) {
-      fetch(LEAD_SHEET_WEBHOOK_URL, {
-        method: "POST",
-        mode: "no-cors",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          fullName: data.fullName,
-          phone: data.mobile,
-          city: data.city,
-          callTime: "",
-          specificTime: "",
-          concern: "",
-          consent: "yes",
-          source: "patient_intake",
-          ...getAttribution(),
-        }),
-      }).catch(() => {});
-    }
+    // Common fields for the Sheet (same tab as the short form).
+    const sheetBody = {
+      fullName: data.fullName,
+      phone: data.mobile,
+      city: data.city,
+      callTime: "",
+      specificTime: "",
+      concern: data.problemDetails ?? "",
+      consent: "yes",
+      source: "patient_intake",
+      ...getAttribution(),
+    };
 
     const payload = {
       fullName: data.fullName,
@@ -100,26 +90,14 @@ export function PatientIntakeForm({
       _honey: data.website_url ?? "",
     };
 
-    try {
-      const res = await fetch(FORMSUBMIT_AJAX_ENDPOINT, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify(payload),
-      });
-      if (!res.ok) {
-        setSubmitError(
-          "Couldn't send right now. Please call +91 750 033 4343.",
-        );
-        return;
-      }
-      pushEvent({ event: "patient_intake_submit", source });
-      router.push("/thanks");
-    } catch {
+    // Sheet is the load-bearing sink; email is best-effort (see lib/lead-submit).
+    const saved = await submitLead({ sheetBody, emailBody: payload });
+    if (!saved) {
       setSubmitError("Network issue. Please call +91 750 033 4343.");
+      return;
     }
+    pushEvent({ event: "patient_intake_submit", source });
+    router.push("/thanks");
   };
 
   return (
