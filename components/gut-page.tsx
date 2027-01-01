@@ -297,20 +297,24 @@ export function GutPage({ page }: { page: GutPageData }) {
 
         <section className="bg-white">
           <div className="container-page py-10 md:py-14">
-            <h2 className="font-heading text-lg font-semibold text-charcoal">Sources</h2>
-            <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm text-charcoal-soft">
-              {page.refs.map((id) => {
-                const r = GUT_REFERENCES[id];
-                return (
-                  <li key={id}>
-                    {r.citation}{" "}
-                    <a href={r.url} target="_blank" rel="noopener noreferrer">
-                      Open source
-                    </a>
-                  </li>
-                );
-              })}
-            </ol>
+            {page.refs.length > 0 && (
+              <>
+                <h2 className="font-heading text-lg font-semibold text-charcoal">Sources</h2>
+                <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm text-charcoal-soft">
+                  {page.refs.map((id) => {
+                    const r = GUT_REFERENCES[id];
+                    return (
+                      <li key={id}>
+                        {r.citation}{" "}
+                        <a href={r.url} target="_blank" rel="noopener noreferrer">
+                          Open source
+                        </a>
+                      </li>
+                    );
+                  })}
+                </ol>
+              </>
+            )}
             <p className="mt-6 max-w-prose text-xs text-charcoal-soft">
               This page is for education and does not replace medical advice. Our approach, including the 2-inch heel method and our Ayurvedic powders, reflects our clinic&rsquo;s experience and is not a claim from a clinical trial. See our{" "}
               <Link href="/medical-disclaimer/">medical disclaimer</Link>.
