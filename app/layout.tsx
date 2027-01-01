@@ -3,6 +3,7 @@ import { Montserrat, Inter, Oswald, Noto_Sans_Devanagari } from "next/font/googl
 import Script from "next/script";
 import "./globals.css";
 import { JsonLd } from "@/components/json-ld";
+import { AttributionCapture } from "@/components/attribution-capture";
 import { graph, organizationNode, websiteNode } from "@/lib/structured-data";
 
 const heading = Montserrat({
@@ -108,6 +109,7 @@ export default function RootLayout({
 
         {/* Server-rendered (next/script would inject it client-side only). */}
         <JsonLd data={SITE_SCHEMA} />
+        <AttributionCapture />
 
         {children}
       </body>

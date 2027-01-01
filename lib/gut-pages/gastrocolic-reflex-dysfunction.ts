@@ -8,9 +8,9 @@ import type { GutPageData } from "./types";
  */
 export const GASTROCOLIC_REFLEX: GutPageData = {
   slug: "gastrocolic-reflex-dysfunction",
-  metaTitle: "Gastrocolic Reflex Dysfunction: Urge to Poop After Eating | IBS Clinic",
+  metaTitle: "Gastrocolic Reflex Treatment: Urge to Poop After Eating | IBS Clinic",
   metaDescription:
-    "Need the toilet right after every meal, but never feel fully clear? Learn how the gastrocolic reflex works, why it feels stronger in IBS, and what helps.",
+    "Need the toilet right after every meal? How the gastrocolic reflex works, why it is stronger in IBS, symptoms, and treatment that helps calm it.",
   kicker: "Gastrocolic reflex",
   h1: "Gastrocolic Reflex Dysfunction: Why You Need the Toilet After Every Meal",
   lead: "You eat, and within minutes you need the toilet. You go, pass a little, and still feel unfinished. Here is what is happening, in simple words, and what can help.",

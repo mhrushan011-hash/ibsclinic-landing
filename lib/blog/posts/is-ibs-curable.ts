@@ -43,6 +43,8 @@ export const post: BlogPost = {
 
 Be careful with anyone who promises a guaranteed or permanent cure.
 
+**Looking for IBS treatment options?** Our [IBS treatment guide](/blogs/ibs-treatment-guide/) compares diet, medicines, Ayurveda and gut-brain therapy, and [medicine for IBS](/blogs/medicine-for-ibs/) explains which medicines suit which symptoms. If you would rather talk it through, [book a consultation](/book-an-appointment/) with our doctors, in Mumbai or online.
+
 ## What recovery usually looks like
 
 | Stage | What you may notice |

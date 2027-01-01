@@ -12,6 +12,7 @@ import {
   type PatientIntakeInput,
 } from "@/lib/patient-schema";
 import { pushEvent } from "@/lib/analytics";
+import { getAttribution } from "@/lib/attribution";
 import {
   FORMSUBMIT_AJAX_ENDPOINT,
   LEAD_SHEET_WEBHOOK_URL,
@@ -68,6 +69,7 @@ export function PatientIntakeForm({
           concern: "",
           consent: "yes",
           source: "patient_intake",
+          ...getAttribution(),
         }),
       }).catch(() => {});
     }

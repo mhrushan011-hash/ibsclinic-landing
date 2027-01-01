@@ -7,6 +7,7 @@ import { useState } from "react";
 import { leadSchema, callTimeLabels, type LeadInput } from "@/lib/schema";
 import { cn } from "@/lib/utils";
 import { pushEvent } from "@/lib/analytics";
+import { getAttribution } from "@/lib/attribution";
 import {
   FORMSUBMIT_AJAX_ENDPOINT,
   LEAD_SHEET_WEBHOOK_URL,
@@ -67,6 +68,7 @@ export function LeadForm({
       concern: data.concern ?? "",
       consent: "yes",
       source: "lead_form",
+      ...getAttribution(),
       _subject: `New IBS lead — ${data.fullName}, ${data.city}, ${callTimeLabels[data.callTime]}`,
       _template: "table",
       _captcha: "false",
