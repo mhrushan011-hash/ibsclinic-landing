@@ -97,6 +97,7 @@ export const GAS_AND_BLOATING: GutPageData = {
         "Cut down on fizzy drinks and chewing gum",
         "Notice your own food triggers with our [IBS diet guide](/ibs-diet/)",
       ],
+      outro: "If gas and bloating come back most days, see how our doctors use [Ayurvedic treatment for gas](/ayurvedic-treatment-for-gas/). Hindi readers can start with [pet mein gas ka gharelu ilaj](/blogs/pet-mein-gas-ka-ilaj/).",
     },
     {
       kind: "note",
@@ -124,8 +125,8 @@ export const GAS_AND_BLOATING: GutPageData = {
       a: "Eating makes the bowel move. This is normal, and it is called the gastrocolic reflex. Some people with IBS feel this urge more strongly, so it is worth mentioning to your doctor.",
     },
     {
-      q: "Pet mein gas bahut banti hai, kya karein?",
-      a: "Time par khayein, dheere chabayein aur gunguna paani peete rahein. Fizzy drinks kam karein, khane ke baad thoda tahlein, aur toilet jaane ki urge ko rokein nahi. Agar aaram na mile to doctor se milein.",
+      q: "Sham ko pet mein gas kyon banti hai?",
+      a: "Din bhar ke khane se gas dheere dheere jama hoti hai, aur agar subah pet poori tarah saaf nahi hua to shaam tak pet aur phool jaata hai. Gharelu upay ke liye hamara Hindi lekh padhein: pet mein gas ka gharelu ilaj.",
       hi: true,
     },
     {
