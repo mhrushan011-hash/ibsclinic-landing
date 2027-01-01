@@ -138,6 +138,8 @@ NIDDK कई कारण बताता है, और एक साथ एक
 
 आयुर्वेद में कब्ज़ को मुख्य रूप से **वात दोष** और कमज़ोर **पाचन अग्नि** से जोड़ा जाता है। IBS Clinic में डॉक्टर आपका मल-पैटर्न, खान-पान, नींद, तनाव और पहले ली गई दवाएँ देखकर योजना बनाते हैं।
 
+महीनों से चल रही कब्ज़ के आयुर्वेदिक इलाज के बारे में पढ़ें: [Chronic constipation treatment](/chronic-constipation-treatment/)।
+
 ## कब तुरंत डॉक्टर को दिखाएँ?
 
 [NIDDK](https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes) के अनुसार कब्ज़ के साथ इनमें से कुछ भी हो तो तुरंत दिखाएँ:

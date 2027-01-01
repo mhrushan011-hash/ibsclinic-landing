@@ -149,6 +149,8 @@ For IBS-C that does not settle, a gastroenterologist may consider prescription m
 
 At IBS Clinic, our doctors treat IBS-C with Ayurvedic formulations, diet and routine chosen for constipation, not the same powder for everyone. We use a different herbal combination for [IBS-C](/products/ibs-c/) and for [IBS-C with a weak gastrocolic reflex](/products/ibs-diapro-diglac-plus/), and we adjust it as your pattern changes. Read more in our [Ayurvedic treatment guide](/blogs/ibs-ayurvedic-treatment/).
 
+If constipation has lasted for months, read how we approach it: [Ayurvedic treatment for chronic constipation](/chronic-constipation-treatment/).
+
 ## When to See a Doctor
 
 IBS does not damage the bowel or raise the risk of bowel cancer, according to [Mayo Clinic](https://www.mayoclinic.org/diseases-conditions/irritable-bowel-syndrome/symptoms-causes/syc-20360016). But do not self-treat constipation if you have:
