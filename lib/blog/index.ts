@@ -35,6 +35,7 @@ import { post as post_ibs_me_kya_khana } from "./posts/ibs-me-kya-khana-chahiye"
 import { post as post_constipation_on_diet } from "./posts/constipation-on-diet";
 import { post as post_ibs_flare_up } from "./posts/ibs-flare-up";
 import { post as post_milk_tea_coffee } from "./posts/milk-tea-coffee-and-ibs";
+import { post as post_ibs_ka_ilaj } from "./posts/ibs-ka-ilaj";
 import { post as post_thyroid_diabetes } from "./posts/thyroid-diabetes-constipation";
 import { post as post_ibs_weight_loss } from "./posts/ibs-and-weight-loss";
 import { post as post_constipation_elderly } from "./posts/constipation-in-elderly";
@@ -78,6 +79,7 @@ const ALL_POSTS: ReadonlyArray<BlogPost> = [
   post_constipation_on_diet,
   post_ibs_flare_up,
   post_milk_tea_coffee,
+  post_ibs_ka_ilaj,
   post_thyroid_diabetes,
   post_ibs_weight_loss,
   post_constipation_elderly,
