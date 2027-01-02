@@ -53,9 +53,6 @@ export function LeadForm({
       return;
     }
 
-    // One payload, sent to both sinks. formsubmit.co reads the `_`-prefixed keys
-    // and ignores the rest; the Apps Script reads its header keys and ignores
-    // the `_`-prefixed control fields.
     const payload = {
       fullName: data.fullName,
       phone: data.phone,
@@ -66,14 +63,9 @@ export function LeadForm({
       consent: "yes",
       source: "lead_form",
       ...getAttribution(),
-      _subject: `New IBS lead — ${data.fullName}, ${data.city}, ${callTimeLabels[data.callTime]}`,
-      _template: "table",
-      _captcha: "false",
-      _honey: data.website_url ?? "",
     };
 
-    // Sheet is the load-bearing sink; email is best-effort (see lib/lead-submit).
-    const saved = await submitLead({ sheetBody: payload, emailBody: payload });
+    const saved = await submitLead(payload);
     if (!saved) {
       setSubmitError("Network issue. Please call +91 750 033 4343.");
       return;

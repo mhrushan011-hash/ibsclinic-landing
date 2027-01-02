@@ -51,47 +51,35 @@ export function PatientIntakeForm({
       return;
     }
 
-    // Common fields for the Sheet (same tab as the short form).
-    const sheetBody = {
+    // The Sheet has one free-text column, so the medical details go into it as labelled lines.
+    const details: ReadonlyArray<[label: string, value: string | undefined]> = [
+      ["Problem", data.problemDetails],
+      ["Common problems", (data.commonProblems ?? []).join(", ")],
+      ["Since", data.problemStart],
+      ["Treated before", data.treatedBefore],
+      ["Past investigations", data.pastInvestigations],
+      ["Other", data.otherInfo],
+      ["Age / gender", `${data.age} / ${genderLabels[data.gender]}`],
+      ["Email", data.email],
+      ["Landline", data.landline],
+      ["Address", [data.address, data.state, data.zip, data.country].filter(Boolean).join(", ")],
+      ["Heard from", data.siteReference],
+    ];
+
+    const saved = await submitLead({
       fullName: data.fullName,
       phone: data.mobile,
       city: data.city,
       callTime: "",
       specificTime: "",
-      concern: data.problemDetails ?? "",
+      concern: details
+        .filter(([, value]) => value)
+        .map(([label, value]) => `${label}: ${value}`)
+        .join("\n"),
       consent: "yes",
       source: "patient_intake",
       ...getAttribution(),
-    };
-
-    const payload = {
-      fullName: data.fullName,
-      email: data.email,
-      gender: genderLabels[data.gender],
-      age: String(data.age),
-      mobile: data.mobile,
-      landline: data.landline ?? "",
-      address: data.address ?? "",
-      city: data.city,
-      state: data.state ?? "",
-      zip: data.zip ?? "",
-      country: data.country ?? "",
-      problemDetails: data.problemDetails,
-      problemStart: data.problemStart ?? "",
-      commonProblems: (data.commonProblems ?? []).join(", "),
-      treatedBefore: data.treatedBefore ?? "",
-      pastInvestigations: data.pastInvestigations ?? "",
-      otherInfo: data.otherInfo ?? "",
-      siteReference: data.siteReference ?? "",
-      consent: "yes",
-      _subject: `New patient intake — ${data.fullName}, ${data.city}, ${data.mobile}`,
-      _template: "table",
-      _captcha: "false",
-      _honey: data.website_url ?? "",
-    };
-
-    // Sheet is the load-bearing sink; email is best-effort (see lib/lead-submit).
-    const saved = await submitLead({ sheetBody, emailBody: payload });
+    });
     if (!saved) {
       setSubmitError("Network issue. Please call +91 750 033 4343.");
       return;

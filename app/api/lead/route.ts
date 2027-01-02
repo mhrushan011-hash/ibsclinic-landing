@@ -4,7 +4,7 @@ export const runtime = "nodejs";
 
 export async function POST() {
   return NextResponse.json(
-    { error: "Deprecated. Forms use formsubmit.co client-side." },
+    { error: "Deprecated. Forms post to the clinic's Google Sheet." },
     { status: 410 }
   );
 }

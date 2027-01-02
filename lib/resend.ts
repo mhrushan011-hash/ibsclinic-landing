@@ -1,4 +1,4 @@
-// Resend removed — forms use formsubmit.co client-side. Stubs kept for import shape.
+// Resend removed — forms post to the clinic's Google Sheet. Stubs kept for import shape.
 export async function sendClinicNotification(_data: unknown): Promise<boolean> {
   return true;
 }
